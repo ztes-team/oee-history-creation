@@ -1,0 +1,35 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  offline-checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tables 4 and 5, offline
+        working-directory: online-resource-1
+        run: |
+          python -I check_table4.py
+          python -I check_table5.py
+  re-execution:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Re-execute every condition in a copy and compare with the stored results
+        run: |
+          cp -r online-resource-1 "$RUNNER_TEMP/or1"
+          cd "$RUNNER_TEMP/or1"
+          python -B -X utf8 examples/migrations/run.py
+          python -B -X utf8 examples/migrations/discover.py
+          python -B -X utf8 examples/migrations/selection_test.py
+          python -B -X utf8 examples/migrations/synthesize.py
+          python -B -X utf8 examples/criterion/run.py
+          sha256sum -c --quiet SHA256SUMS.txt

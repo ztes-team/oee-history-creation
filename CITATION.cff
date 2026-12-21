@@ -1,0 +1,105 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Seobe: an executable study of history and creation in evolutionary AI systems"
+type: software
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/ztes-team/seobe"
+authors:
+  - family-names: "Radenković"
+    given-names: "Miloš"
+    affiliation: "School of Computing, Union University, Belgrade"
+    orcid: "https://orcid.org/0000-0002-1708-9799"
+  - family-names: "Labus"
+    given-names: "Aleksandra"
+    affiliation: "University of Belgrade, FON"
+    orcid: "https://orcid.org/0000-0002-7716-5845"
+  - family-names: "Prokhorov"
+    given-names: "Sergei"
+    affiliation: "S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow"
+    orcid: "https://orcid.org/0000-0002-1874-8602"
+  - family-names: "Radenković"
+    given-names: "Božidar"
+    affiliation: "University of Belgrade, FON"
+    orcid: "https://orcid.org/0000-0003-2111-7788"
+abstract: >-
+  Seobe (Migrations) is the executable instance of "An Ontology of History and Creation for
+  Evolutionary AI Systems", run on ZTES Minimal 0.1.4 with recorded runs and deterministic replay.
+  Seobe I-IV show that supplied, selected and synthesized learners agree on every test while the
+  record shows which was installed; Seobe V transforms the eschatological criterion itself under
+  evolutive consensus, with the synergy of the configuration computed as a KPI abstraction. The
+  repository holds Online Resource 1 of the paper with offline checks of its Tables 4 and 5, and
+  the concepts of the paper arranged by dependency and status.
+keywords:
+  - Zero Tier Execution Substrate (ZTES)
+  - OEE calculus
+  - evolutive systems
+  - evolutionary AI
+  - adaptive agents
+  - deterministic replay
+  - eschatological criterion
+  - evolutive consensus
+  - Harsanyi dividends
+  - synergy
+  - evolvability
+  - program synthesis
+  - reproducible research
+references:
+  - type: software
+    title: "ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus"
+    authors:
+      - {family-names: "Škarić", given-names: "Milan"}
+      - {family-names: "Ivanović", given-names: "Aleksandar"}
+      - {family-names: "Radenković", given-names: "Miloš"}
+      - {family-names: "Prokhorov", given-names: "Sergei"}
+      - {family-names: "Labus", given-names: "Aleksandra"}
+      - {family-names: "Radenković", given-names: "Božidar"}
+    doi: "10.5281/zenodo.25256193"
+    version: "0.1.4"
+    commit: "b16a4f834263a30f9006978bd27c41c1077c0b9d"
+    repository-code: "https://github.com/ztes-team/ztes-minimal"
+    notes: "Included unchanged in online-resource-1/vendor/ztes-minimal; all versions: https://doi.org/10.5281/zenodo.24416119."
+  - type: article
+    title: "Zero Tier Execution Substrate for Evolutionary Software Systems"
+    authors:
+      - {family-names: "Ivanović", given-names: "Aleksandar"}
+      - {family-names: "Radenković", given-names: "Miloš"}
+      - {family-names: "Prokhorov", given-names: "Sergei"}
+      - {family-names: "Labus", given-names: "Aleksandra"}
+      - {family-names: "Radenković", given-names: "Božidar"}
+    journal: "Systems"
+    year: 2026
+    volume: 14
+    start: 547
+    doi: "10.3390/systems14050547"
+  - type: article
+    title: "Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive agents"
+    authors:
+      - {family-names: "Radenković", given-names: "Miloš"}
+      - {family-names: "Radosavljević", given-names: "Nemanja"}
+      - {family-names: "Labus", given-names: "Aleksandra"}
+      - {family-names: "Prokhorov", given-names: "Sergei"}
+      - {family-names: "Radenković", given-names: "Božidar"}
+    journal: "Facta Universitatis, Series: Electronics and Energetics"
+    year: 2026
+    volume: 39
+    issue: 4
+    start: 723
+    end: 765
+    notes: "DOI 10.2298/FUEE2604723R"
+    url: "https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966"
+  - type: generic
+    title: "A Calculus of Execution for Interacting Binary Relations"
+    authors:
+      - {family-names: "Škarić", given-names: "Milan"}
+      - {family-names: "Ivanović", given-names: "Aleksandar"}
+      - {family-names: "Radenković", given-names: "Miloš"}
+      - {family-names: "Prokhorov", given-names: "Sergei"}
+      - {family-names: "Labus", given-names: "Aleksandra"}
+      - {family-names: "Radenković", given-names: "Božidar"}
+    publisher: {name: "Zenodo"}
+    year: 2026
+    version: "6"
+    doi: "10.5281/zenodo.24665076"

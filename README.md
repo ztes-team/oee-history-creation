@@ -1,0 +1,85 @@
+# Seobe: an executable study of history and creation in evolutionary AI systems
+
+**Seobe (Migrations) is the executable instance of the paper “An Ontology of History and Creation
+for Evolutionary AI Systems”. It runs on ZTES Minimal, the zero-tier execution substrate of the OEE
+calculus, so every run is recorded in one append-only record and can be checked again from that
+record alone.**
+
+- **Seobe I–IV** (Sections 9.2–9.10 of the paper): supplied, selected and synthesized learners agree
+  on every test under the 24 priority orders, while the record shows which learner was installed and
+  how (Table 4).
+- **Seobe V** (Section 9.11): the eschatological criterion itself is transformed. The governing event
+  is admitted only with the consent of three authorities and with all four agents present on one
+  prefix; the value of the goal lies wholly in the synergy of the full configuration (Table 5).
+
+The scores are synthetic. No data of performers or audience members are included.
+
+## Check the tables in one minute
+
+No installation is needed: Python 3.10 or later, no network, no packages.
+
+```
+cd online-resource-1
+python check_table4.py
+python check_table5.py
+```
+
+Each checker verifies the SHA-256 digests of the supplement and compares the stored results with the
+table; Table 5 is recomputed (Harsanyi dividends, interaction index) without the ZTES code. Both end
+with `PASS`. What each row means, and which events in the traces to look at, is in the
+[guide of the supplement](online-resource-1/README.md).
+
+## Run everything again
+
+From `online-resource-1/`, in a copy if you want to keep the folder untouched:
+
+```
+python -B -X utf8 examples/migrations/run.py
+python -B -X utf8 examples/migrations/discover.py
+python -B -X utf8 examples/migrations/selection_test.py
+python -B -X utf8 examples/migrations/synthesize.py
+python -B -X utf8 examples/criterion/run.py
+```
+
+They re-execute 96, 156, 800, 792 and 252 ZTES runs (the last with two aggregate executions of the
+KPI abstraction `synergy`), verify judgment and derivation replay, and compare with the stored
+results without rewriting them. They use the copy of ZTES Minimal 0.1.4 included in the supplement;
+together they take about two minutes.
+
+## Contents
+
+| Folder | What it holds |
+|---|---|
+| [`online-resource-1/`](online-resource-1/README.md) | Online Resource 1 of the paper, byte for byte: Seobe I–IV (`examples/migrations/`), Seobe V (`examples/criterion/`), the checkers, the digest list and ZTES Minimal 0.1.4 (`vendor/`) |
+| [`theory/`](theory/README.md) | The concepts of the paper as one system: statements, dependencies, status (adopted, introduced, reading, executed), regimes and open questions |
+
+`online-resource-1/` is never edited in place: a new version of the supplement replaces it whole,
+with its own digest list. Further studies enter as new folders, each with a design committed before
+its first run.
+
+## Related repositories
+
+- [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): the substrate, with Axiom 0, the record,
+  R1 and R2, and the examples of the calculus (https://doi.org/10.5281/zenodo.24416119; version 0.1.4,
+  https://doi.org/10.5281/zenodo.25256193).
+- [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents): heuristic agents and
+  their experiments on the same substrate.
+
+## The papers
+
+- Radenković M, Labus A, Prokhorov S, Radenković B. An Ontology of History and Creation for
+  Evolutionary AI Systems. Manuscript, 2026.
+- Ivanović A, Radenković M, Prokhorov S, Labus A, Radenković B (2026). Zero Tier Execution Substrate
+  for Evolutionary Software Systems. Systems 14:547. https://doi.org/10.3390/systems14050547
+- Radenković M, Radosavljević N, Labus A, Prokhorov S, Radenković B (2026). Evolutive consensus for
+  agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe
+  evolutive agents. Facta Universitatis, Series: Electronics and Energetics 39(4):723–765.
+  DOI 10.2298/FUEE2604723R
+- Škarić M, Ivanović A, Radenković M, Prokhorov S, Labus A, Radenković B (2026). A Calculus of
+  Execution for Interacting Binary Relations. Version 6. https://doi.org/10.5281/zenodo.24665076
+
+## License and citation
+
+Code is under the [MIT License](LICENSE); records, results and documentation are under CC BY 4.0
+([LICENSE-DATA.md](LICENSE-DATA.md)). The included copy of ZTES Minimal keeps its own license and
+citation metadata. To cite this repository, use [CITATION.cff](CITATION.cff).
