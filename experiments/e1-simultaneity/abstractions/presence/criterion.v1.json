@@ -1,0 +1,16 @@
+{
+  "note": "Only members, only after the ending, and each event changes the agent's presence.",
+  "inputs": {
+    "context": [
+      "ending",
+      "presence"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Presence"
+    }
+  },
+  "body": {
+    "result": "ending is not None and w['agent'] in MEMBERS and here(presence, w['agent']) != w['present']"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Consent to the proposed rule, once, while present, in a tick after the proposal and after the inquiry is complete.",
+  "inputs": {
+    "context": [
+      "ending",
+      "presence",
+      "acts",
+      "mine",
+      "inquiries",
+      "now"
+    ]
+  },
+  "returns": "Consent",
+  "body": {
+    "result": "consent_next(AGENT, AUTHORITY, ending, presence, acts, mine, inquiries, now, ACTIONS)"
+  }
+}

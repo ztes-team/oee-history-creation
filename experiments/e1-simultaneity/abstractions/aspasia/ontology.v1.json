@@ -1,0 +1,18 @@
+{
+  "note": "The creator, one step per tick: the obstruction certificate, then the proposal derived from John's entry, then the governing event that carries the new chapter rule.",
+  "inputs": {
+    "context": [
+      "ending",
+      "priority",
+      "presence",
+      "played",
+      "acts",
+      "agreed",
+      "now"
+    ]
+  },
+  "returns": "Act",
+  "body": {
+    "result": "aspasia_next(ending, priority, presence, played, acts, agreed, now, MEMBERS, ACTIONS, DELTA_MODE, K_C)"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "note": "A permutation of the four actions, bound once after the ending.",
+  "inputs": {
+    "context": [
+      "ending",
+      "priority"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": {
+        "list": "text"
+      }
+    }
+  },
+  "body": {
+    "result": "ending is not None and priority is None and sorted(w) == sorted(ACTIONS)"
+  }
+}

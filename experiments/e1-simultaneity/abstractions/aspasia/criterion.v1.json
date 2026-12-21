@@ -1,0 +1,21 @@
+{
+  "note": "Each act in its turn and in its own tick, resting only on earlier ticks; the governing event only after a recorded consensus, with all members present, carrying exactly the compiled rule.",
+  "inputs": {
+    "context": [
+      "ending",
+      "priority",
+      "presence",
+      "played",
+      "acts",
+      "agreed",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Act"
+    }
+  },
+  "body": {
+    "result": "aspasia_ok(w, ending, priority, presence, played, acts, agreed, now, MEMBERS, ACTIONS, DELTA_MODE, K_C)"
+  }
+}

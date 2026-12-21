@@ -1,0 +1,9 @@
+# Online Resource 1 needs nothing: its checkers use the standard library, and its programs use the
+# copy of ZTES Minimal 0.1.4 in online-resource-1/vendor.
+#
+# The experiments run on ZTES Minimal 0.1.4 installed as a package, at the commit of release v0.1.4
+# (https://doi.org/10.5281/zenodo.25256193), the same code as the copy in online-resource-1/vendor.
+ztes @ git+https://github.com/ztes-team/ztes-minimal@b16a4f834263a30f9006978bd27c41c1077c0b9d
+# E1: exact counts (the oracle falls back to plain Python without numpy) and the figures
+numpy
+matplotlib

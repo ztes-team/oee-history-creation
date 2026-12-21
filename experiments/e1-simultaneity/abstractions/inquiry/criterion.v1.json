@@ -1,0 +1,19 @@
+{
+  "note": "The next batch, in its own tick, and under the proposed rule every order in it reaches G*.",
+  "inputs": {
+    "context": [
+      "ending",
+      "presence",
+      "acts",
+      "inquiries",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Inquiry"
+    }
+  },
+  "body": {
+    "result": "inquiry_ok(w, ending, presence, acts, inquiries, now, ACTIONS, K_S)"
+  }
+}

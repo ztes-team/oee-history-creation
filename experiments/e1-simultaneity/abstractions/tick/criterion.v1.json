@@ -1,0 +1,16 @@
+{
+  "note": "Ticks follow one another after the ending: 0, 1, 2, ...",
+  "inputs": {
+    "context": [
+      "ending",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "integer"
+    }
+  },
+  "body": {
+    "result": "ending is not None and w == now + 1"
+  }
+}

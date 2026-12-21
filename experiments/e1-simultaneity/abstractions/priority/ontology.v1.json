@@ -1,0 +1,10 @@
+{
+  "note": "A preference order of the four actions for the new chapter.",
+  "inputs": {
+    "context": []
+  },
+  "returns": {
+    "list": "text"
+  },
+  "boundary": true
+}

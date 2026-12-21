@@ -1,0 +1,21 @@
+{
+  "note": "The agent's own authority judges the proposed rule (member_ok).",
+  "inputs": {
+    "context": [
+      "ending",
+      "presence",
+      "played",
+      "acts",
+      "mine",
+      "inquiries",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Consent"
+    }
+  },
+  "body": {
+    "result": "consent_ok(w, AGENT, AUTHORITY, ending, presence, played, acts, mine, inquiries, now, ACTIONS)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Socrates' inquiry: K_S of the 24 orders per tick, while he is present, after the proposal.",
+  "inputs": {
+    "context": [
+      "ending",
+      "presence",
+      "acts",
+      "inquiries",
+      "now"
+    ]
+  },
+  "returns": "Inquiry",
+  "body": {
+    "result": "inquiry_next(ending, presence, acts, inquiries, now, ACTIONS, K_S)"
+  }
+}

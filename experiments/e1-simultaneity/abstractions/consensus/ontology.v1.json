@@ -1,0 +1,22 @@
+{
+  "note": "Evolutive consensus as an abstraction: Not Yet until the proposal and every consent exist (horizon), then until all members are present in a tick after the last consent (body).",
+  "inputs": {
+    "context": [
+      "presence",
+      "acts",
+      "consents",
+      "agreed",
+      "now"
+    ]
+  },
+  "returns": "Consensus",
+  "body": {
+    "result": "consensus_value(presence, acts, consents, agreed, now, MEMBERS, AUTHORITIES)"
+  },
+  "requires": {
+    "aspasia": 2,
+    "pericles": 1,
+    "socrates": 1,
+    "alcibiades": 1
+  }
+}

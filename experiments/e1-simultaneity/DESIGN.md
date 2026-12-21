@@ -150,4 +150,19 @@ regenerates them).
 
 ## Amendments
 
-None.
+All made on 22 December 2026, after this design was committed and before the full run of the 3,600
+runs; none changes a rule of the model, a condition, a cause or a prediction.
+
+1. **A count.** With ℓ_min = 2 a cell has at most 47 starts per agent, so at most 47⁴ ≈ 4.9 million
+   start tuples, not 46⁴ ≈ 4.5 million as written above.
+2. **What the oracle lists.** The first trial runs disagreed with the oracle in what was listed, not
+   in the rules: the oracle had listed the steps only up to the first failure, while the record holds
+   every step that happens, such as the consent of an agent after another agent has failed, or a
+   consensus that is admitted when g can no longer be. The oracle now lists every step that happens;
+   the rules, the causes and their order are unchanged.
+3. **The co-presence flag** stored for each run counts the consents that were given. E1-H1 concerns
+   only the runs that reach G\*, in which all three exist.
+4. **Representative records.** For each outcome, the first run with that outcome in the fixed order
+   of cells and runs; its cell and run are stated in `results/summary.json`.
+5. **A technical correction.** The chapter rule carried by g declares its item type inline: ZTES
+   requires a carried specification to be self-contained.

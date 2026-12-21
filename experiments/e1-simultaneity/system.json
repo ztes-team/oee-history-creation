@@ -1,0 +1,205 @@
+{
+  "system": "seobe-e1-simultaneity",
+  "title": "Seobe VI, E1 | Simultaneity against capability: the quadrangle in ticks, with random presence and capability as speed of work",
+  "abstractions": [
+    "scene",
+    "speech",
+    "epilogue",
+    "priority",
+    "tick",
+    "presence",
+    "chapter",
+    "seal",
+    "aspasia",
+    "pericles",
+    "inquiry",
+    "socrates",
+    "alcibiades",
+    "consensus"
+  ],
+  "types": {
+    "Score": {
+      "record": {
+        "motif": "text",
+        "order": {
+          "list": "text"
+        }
+      }
+    },
+    "Ending": {
+      "record": {
+        "dance": "text",
+        "music": "text",
+        "inscription": "text",
+        "silent": "boolean",
+        "entry": "text",
+        "last_order": {
+          "list": "text"
+        }
+      }
+    },
+    "Presence": {
+      "record": {
+        "agent": "text",
+        "present": "boolean"
+      }
+    },
+    "Opening": {
+      "record": {
+        "entry": "text",
+        "order": {
+          "list": "text"
+        }
+      }
+    },
+    "Act": {
+      "record": {
+        "kind": "text",
+        "certificate": "json",
+        "delta": "json",
+        "specifications": {
+          "list": "specification"
+        },
+        "tick": "integer"
+      }
+    },
+    "Consent": {
+      "record": {
+        "agent": "text",
+        "authority": "text",
+        "delta": "json",
+        "tick": "integer"
+      }
+    },
+    "Consensus": {
+      "record": {
+        "delta": "json",
+        "members": {
+          "list": "text"
+        },
+        "authorities": {
+          "list": "text"
+        },
+        "consents": "json",
+        "present": {
+          "list": "text"
+        },
+        "tick": "integer",
+        "window": "integer",
+        "coalition": "text"
+      }
+    },
+    "Inquiry": {
+      "record": {
+        "orders": {
+          "list": "integer"
+        },
+        "tick": "integer"
+      }
+    },
+    "Item": {
+      "record": {
+        "item": "text",
+        "tick": "integer"
+      }
+    }
+  },
+  "constants": {
+    "ACTIONS": [
+      "glas",
+      "truba",
+      "korak",
+      "pljesak"
+    ],
+    "MOTIFS": [
+      "zemlja",
+      "zora",
+      "kolo"
+    ],
+    "INSCRIPTION": "Smrt je samo varka ljudskih očiju.",
+    "MEMBERS": [
+      "aspasia",
+      "pericles",
+      "socrates",
+      "alcibiades"
+    ],
+    "AUTHORITIES": {
+      "aspasia": "creator",
+      "pericles": "political",
+      "socrates": "philosophical",
+      "alcibiades": "instrument"
+    },
+    "K_S": 1,
+    "K_C": 1
+  },
+  "bindings": {
+    "scores": {
+      "from": "scene",
+      "select": "all"
+    },
+    "said": {
+      "from": "speech",
+      "select": "all"
+    },
+    "ending": {
+      "from": "epilogue",
+      "select": "last",
+      "default": null
+    },
+    "priority": {
+      "from": "priority",
+      "select": "last",
+      "default": null
+    },
+    "presence": {
+      "from": "presence",
+      "select": "all"
+    },
+    "played": {
+      "from": "chapter",
+      "select": "all"
+    },
+    "closed": {
+      "from": "seal",
+      "select": "exists"
+    },
+    "acts": {
+      "from": "aspasia",
+      "select": "all"
+    },
+    "mine": {
+      "from": "$self",
+      "select": "all"
+    },
+    "consents": {
+      "from": [
+        "pericles",
+        "socrates",
+        "alcibiades"
+      ],
+      "select": "all"
+    },
+    "agreed": {
+      "from": "consensus",
+      "select": "all"
+    },
+    "now": {
+      "note": "logical time: the last admitted tick",
+      "from": "tick",
+      "select": "last",
+      "default": -1
+    },
+    "inquiries": {
+      "from": "inquiry",
+      "select": "all"
+    }
+  },
+  "plan": [
+    {
+      "phase": 1
+    },
+    {
+      "phase": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "note": "G*: the inherited word opens the chapter and every action is performed exactly once. This criterion never changes.",
+  "inputs": {
+    "context": [
+      "ending",
+      "played",
+      "closed"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Opening"
+    }
+  },
+  "body": {
+    "result": "ending is not None and not closed and len(played) == len(ACTIONS) + 1 and w['entry'] == played[0]['item'] and w['order'] == [p['item'] for p in played[1:]] and goal_holds(w['entry'], w['order'], ending, ACTIONS)"
+  }
+}

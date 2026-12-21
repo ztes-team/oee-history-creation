@@ -1,0 +1,15 @@
+{
+  "note": "The criterion of the play: the inscription is the last image, so no event of a new chapter is admitted after the ending.",
+  "inputs": {
+    "context": [
+      "ending"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Item"
+    }
+  },
+  "body": {
+    "result": "ending is None"
+  }
+}

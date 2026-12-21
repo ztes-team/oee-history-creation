@@ -1,0 +1,21 @@
+{
+  "note": "tau_Q: every member's condition is evaluated again on this one prefix, and all are present.",
+  "inputs": {
+    "context": [
+      "ending",
+      "presence",
+      "played",
+      "acts",
+      "consents",
+      "agreed",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Consensus"
+    }
+  },
+  "body": {
+    "result": "consensus_ok(w, ending, presence, played, acts, consents, agreed, now, MEMBERS, AUTHORITIES, ACTIONS)"
+  }
+}

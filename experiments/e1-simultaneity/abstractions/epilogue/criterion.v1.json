@@ -1,0 +1,17 @@
+{
+  "note": "The last score, the line or the silence, the music and the inscription are preserved.",
+  "inputs": {
+    "context": [
+      "scores",
+      "said",
+      "ending"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Ending"
+    }
+  },
+  "body": {
+    "result": "not ending and len(scores) == len(MOTIFS) and w == ending_of(scores, said, INSCRIPTION)"
+  }
+}

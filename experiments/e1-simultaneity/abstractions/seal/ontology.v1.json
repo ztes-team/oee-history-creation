@@ -1,0 +1,14 @@
+{
+  "note": "Seal the opening of the new chapter: its word and its four actions.",
+  "inputs": {
+    "context": [
+      "ending",
+      "played",
+      "closed"
+    ]
+  },
+  "returns": "Opening",
+  "body": {
+    "result": "{'entry': played[0]['item'], 'order': [p['item'] for p in played[1:]]} if ending is not None and not closed and len(played) == len(ACTIONS) + 1 else None"
+  }
+}
