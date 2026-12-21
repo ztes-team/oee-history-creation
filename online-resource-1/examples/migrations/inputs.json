@@ -1,0 +1,51 @@
+{
+  "speech": "Smrti nema, ima samo seoba.",
+  "priority": [
+    "korak",
+    "pljesak",
+    "glas",
+    "truba"
+  ],
+  "histories": {
+    "A": [
+      [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ]
+    ],
+    "B": [
+      [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ],
+      [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ]
+    ]
+  }
+}

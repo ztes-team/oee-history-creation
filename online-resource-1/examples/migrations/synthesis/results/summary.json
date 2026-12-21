@@ -1,0 +1,9778 @@
+{
+  "scope": "Constructed histories. Kolo is feedback for synthesis, not a held-out prediction.",
+  "criterion": "Cover all observations plus at least one unused word. Minimize width, then syntax size.",
+  "control": "Reverse the priorities of width and syntax size. Defer on any remaining tie.",
+  "common_epilogue": {
+    "dance": "closed",
+    "music": "Đurđevdan",
+    "inscription": "Smrt je samo varka ljudskih očiju.",
+    "silent": true,
+    "entry": "Smrti nema, ima samo seoba.",
+    "last_order": [
+      "glas",
+      "korak",
+      "truba",
+      "pljesak"
+    ]
+  },
+  "cases": {
+    "A": {
+      "history": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            4,
+            4
+          ],
+          "best": [
+            "14&E"
+          ],
+          "code": "14&E",
+          "viable_in_full_grammar": 86,
+          "same_minimum_width": [
+            "134|&E",
+            "14&E",
+            "1E34|E&",
+            "1E3E4E|&",
+            "1E4E&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ],
+            [
+              2,
+              24,
+              12
+            ]
+          ],
+          "learner": "18164ae52a1f30511b0fe05185e64e2bd59c9e27576413a535ce0047dad075f4",
+          "expression": "[w for w in DOMAIN if any((w[0] == s['order'][0] and w[3] == s['order'][3]) for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ]
+          ],
+          "novel_outputs": 4
+        },
+        "shortest": {
+          "cost": [
+            2,
+            6
+          ],
+          "best": [
+            "1E"
+          ],
+          "code": "1E",
+          "viable_in_full_grammar": 86,
+          "same_minimum_width": [
+            "134|&E",
+            "14&E",
+            "1E34|E&",
+            "1E3E4E|&",
+            "1E4E&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ]
+          ],
+          "learner": "fc11632bc1c78b5c53b15f5c40db51746d54d558839a8f54920ea3191e27683d",
+          "expression": "[w for w in DOMAIN if any(w[0] == s['order'][0] for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "novel_outputs": 12
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "shortest": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "precedence": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "analogy": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ]
+      },
+      "priorities_different_from_both": 8,
+      "first_difference_example": {
+        "priority": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "selective": [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        "shortest": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "precedence": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "analogy": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ]
+      },
+      "comparisons": {
+        "precedence": {
+          "different": 8,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            8,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 8,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            8,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 8,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            8,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        }
+      ]
+    },
+    "A-12": {
+      "history": [
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            6,
+            5
+          ],
+          "best": [
+            "1E4E&"
+          ],
+          "code": "1E4E&",
+          "viable_in_full_grammar": 77,
+          "same_minimum_width": [
+            "1E4E&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ],
+            [
+              2,
+              24,
+              11
+            ],
+            [
+              3,
+              144,
+              64
+            ]
+          ],
+          "learner": "0308da5bc2d995b19502203f64037eb0f82e9ab43e906e5dbbd6d9acfc2d8272",
+          "expression": "[w for w in DOMAIN if (any(w[0] == s['order'][0] for s in scores) and any(w[3] == s['order'][3] for s in scores))]",
+          "new_words": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 13
+        },
+        "shortest": {
+          "cost": [
+            2,
+            12
+          ],
+          "best": [
+            "1E",
+            "4E"
+          ],
+          "code": "",
+          "viable_in_full_grammar": 77,
+          "same_minimum_width": [
+            "1E4E&"
+          ],
+          "without_last_observation": null,
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ]
+          ],
+          "learner": null,
+          "new_words": [],
+          "novel_outputs": 0
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "shortest": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "precedence": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "analogy": [
+          "korak",
+          "pljesak",
+          "truba",
+          "glas"
+        ]
+      },
+      "priorities_different_from_both": 12,
+      "first_difference_example": {
+        "priority": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "selective": [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        "shortest": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "precedence": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "analogy": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ]
+      },
+      "comparisons": {
+        "precedence": {
+          "different": 14,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            8,
+            6,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 19,
+          "first_action_changed": 12,
+          "first_difference_by_position": [
+            12,
+            2,
+            5,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 22,
+          "first_action_changed": 12,
+          "first_difference_by_position": [
+            12,
+            7,
+            3,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ]
+        }
+      ]
+    },
+    "A-23": {
+      "history": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            3,
+            7
+          ],
+          "best": [
+            "2E13&E&",
+            "2E14&E&",
+            "3E12&E&",
+            "3E14&E&",
+            "4E12&E&",
+            "4E13&E&"
+          ],
+          "code": "",
+          "viable_in_full_grammar": 151,
+          "same_minimum_width": [
+            "1E2E3E&&",
+            "1E2E4E&&",
+            "1E3E4E&&",
+            "2E13&E&",
+            "2E14&E&",
+            "2E1E3E&&",
+            "2E1E4E&&",
+            "3E12&E&",
+            "3E14&E&",
+            "3E1E2E&&",
+            "3E1E4E&&",
+            "4E12&E&",
+            "4E13&E&",
+            "4E1E2E&&",
+            "4E1E3E&&"
+          ],
+          "without_last_observation": null,
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              4
+            ],
+            [
+              2,
+              24,
+              24
+            ],
+            [
+              3,
+              144,
+              123
+            ]
+          ],
+          "learner": null,
+          "new_words": [],
+          "novel_outputs": 0
+        },
+        "shortest": {
+          "cost": [
+            2,
+            6
+          ],
+          "best": [
+            "1E"
+          ],
+          "code": "1E",
+          "viable_in_full_grammar": 151,
+          "same_minimum_width": [
+            "1E2E3E&&",
+            "1E2E4E&&",
+            "1E3E4E&&",
+            "2E13&E&",
+            "2E14&E&",
+            "2E1E3E&&",
+            "2E1E4E&&",
+            "3E12&E&",
+            "3E14&E&",
+            "3E1E2E&&",
+            "3E1E4E&&",
+            "4E12&E&",
+            "4E13&E&",
+            "4E1E2E&&",
+            "4E1E3E&&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "learner": "fc11632bc1c78b5c53b15f5c40db51746d54d558839a8f54920ea3191e27683d",
+          "expression": "[w for w in DOMAIN if any(w[0] == s['order'][0] for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "novel_outputs": 16
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "shortest": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "precedence": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "analogy": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      },
+      "priorities_different_from_both": 12,
+      "first_difference_example": {
+        "priority": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "selective": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "shortest": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "precedence": [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        "analogy": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ]
+      },
+      "comparisons": {
+        "precedence": {
+          "different": 16,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            12,
+            4,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 16,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            16,
+            0,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 20,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            16,
+            4,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        }
+      ]
+    },
+    "A-34": {
+      "history": [
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            6,
+            2
+          ],
+          "best": [
+            "1E"
+          ],
+          "code": "1E",
+          "viable_in_full_grammar": 43,
+          "same_minimum_width": [
+            "1E"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              1
+            ],
+            [
+              2,
+              24,
+              6
+            ],
+            [
+              3,
+              144,
+              36
+            ]
+          ],
+          "learner": "fc11632bc1c78b5c53b15f5c40db51746d54d558839a8f54920ea3191e27683d",
+          "expression": "[w for w in DOMAIN if any(w[0] == s['order'][0] for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 12
+        },
+        "shortest": {
+          "cost": [
+            2,
+            6
+          ],
+          "best": [
+            "1E"
+          ],
+          "code": "1E",
+          "viable_in_full_grammar": 43,
+          "same_minimum_width": [
+            "1E"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "korak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              1
+            ]
+          ],
+          "learner": "fc11632bc1c78b5c53b15f5c40db51746d54d558839a8f54920ea3191e27683d",
+          "expression": "[w for w in DOMAIN if any(w[0] == s['order'][0] for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "korak",
+              "pljesak",
+              "truba"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 12
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "shortest": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "precedence": [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        "analogy": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      },
+      "priorities_different_from_both": 0,
+      "first_difference_example": null,
+      "comparisons": {
+        "precedence": {
+          "different": 0,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 12,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            12,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 0,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "shortest": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "precedence": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "history": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            4,
+            4
+          ],
+          "best": [
+            "14&E"
+          ],
+          "code": "14&E",
+          "viable_in_full_grammar": 86,
+          "same_minimum_width": [
+            "14&E",
+            "1E4E&",
+            "412|&E",
+            "4E12|E&",
+            "4E1E2E|&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ],
+            [
+              2,
+              24,
+              12
+            ]
+          ],
+          "learner": "18164ae52a1f30511b0fe05185e64e2bd59c9e27576413a535ce0047dad075f4",
+          "expression": "[w for w in DOMAIN if any((w[0] == s['order'][0] and w[3] == s['order'][3]) for s in scores)]",
+          "new_words": [
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 4
+        },
+        "shortest": {
+          "cost": [
+            2,
+            6
+          ],
+          "best": [
+            "4E"
+          ],
+          "code": "4E",
+          "viable_in_full_grammar": 86,
+          "same_minimum_width": [
+            "14&E",
+            "1E4E&",
+            "412|&E",
+            "4E12|E&",
+            "4E1E2E|&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ]
+          ],
+          "learner": "f053bf88051728e6be75e060c826802f8d3e5ee396e6081e7eb8d00682190846",
+          "expression": "[w for w in DOMAIN if any(w[3] == s['order'][3] for s in scores)]",
+          "new_words": [
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 12
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "shortest": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "precedence": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "analogy": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ]
+      },
+      "priorities_different_from_both": 8,
+      "first_difference_example": {
+        "priority": [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        "selective": [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        "shortest": [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        "precedence": [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        "analogy": [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ]
+      },
+      "comparisons": {
+        "precedence": {
+          "different": 8,
+          "first_action_changed": 8,
+          "first_difference_by_position": [
+            8,
+            0,
+            0,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 8,
+          "first_action_changed": 8,
+          "first_difference_by_position": [
+            8,
+            0,
+            0,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 8,
+          "first_action_changed": 8,
+          "first_difference_by_position": [
+            8,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        }
+      ]
+    },
+    "B-12": {
+      "history": [
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            6,
+            2
+          ],
+          "best": [
+            "4E"
+          ],
+          "code": "4E",
+          "viable_in_full_grammar": 43,
+          "same_minimum_width": [
+            "4E"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              1
+            ],
+            [
+              2,
+              24,
+              6
+            ],
+            [
+              3,
+              144,
+              36
+            ]
+          ],
+          "learner": "f053bf88051728e6be75e060c826802f8d3e5ee396e6081e7eb8d00682190846",
+          "expression": "[w for w in DOMAIN if any(w[3] == s['order'][3] for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 12
+        },
+        "shortest": {
+          "cost": [
+            2,
+            6
+          ],
+          "best": [
+            "4E"
+          ],
+          "code": "4E",
+          "viable_in_full_grammar": 43,
+          "same_minimum_width": [
+            "4E"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              1
+            ]
+          ],
+          "learner": "f053bf88051728e6be75e060c826802f8d3e5ee396e6081e7eb8d00682190846",
+          "expression": "[w for w in DOMAIN if any(w[3] == s['order'][3] for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 12
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "shortest": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "precedence": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "analogy": [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      },
+      "priorities_different_from_both": 0,
+      "first_difference_example": null,
+      "comparisons": {
+        "precedence": {
+          "different": 0,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 12,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            12,
+            0,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 0,
+          "first_action_changed": 0,
+          "first_difference_by_position": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        }
+      ]
+    },
+    "B-23": {
+      "history": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            3,
+            7
+          ],
+          "best": [
+            "1E24&E&",
+            "1E34&E&",
+            "2E14&E&",
+            "2E34&E&",
+            "3E14&E&",
+            "3E24&E&"
+          ],
+          "code": "",
+          "viable_in_full_grammar": 151,
+          "same_minimum_width": [
+            "1E24&E&",
+            "1E2E4E&&",
+            "1E34&E&",
+            "1E3E4E&&",
+            "2E14&E&",
+            "2E1E4E&&",
+            "2E34&E&",
+            "2E3E4E&&",
+            "3E14&E&",
+            "3E1E4E&&",
+            "3E24&E&",
+            "3E2E4E&&",
+            "4E1E2E&&",
+            "4E1E3E&&",
+            "4E2E3E&&"
+          ],
+          "without_last_observation": null,
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              4
+            ],
+            [
+              2,
+              24,
+              24
+            ],
+            [
+              3,
+              144,
+              123
+            ]
+          ],
+          "learner": null,
+          "new_words": [],
+          "novel_outputs": 0
+        },
+        "shortest": {
+          "cost": [
+            2,
+            6
+          ],
+          "best": [
+            "4E"
+          ],
+          "code": "4E",
+          "viable_in_full_grammar": 151,
+          "same_minimum_width": [
+            "1E24&E&",
+            "1E2E4E&&",
+            "1E34&E&",
+            "1E3E4E&&",
+            "2E14&E&",
+            "2E1E4E&&",
+            "2E34&E&",
+            "2E3E4E&&",
+            "3E14&E&",
+            "3E1E4E&&",
+            "3E24&E&",
+            "3E2E4E&&",
+            "4E1E2E&&",
+            "4E1E3E&&",
+            "4E2E3E&&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              4
+            ]
+          ],
+          "learner": "f053bf88051728e6be75e060c826802f8d3e5ee396e6081e7eb8d00682190846",
+          "expression": "[w for w in DOMAIN if any(w[3] == s['order'][3] for s in scores)]",
+          "new_words": [
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "glas",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "truba",
+              "korak",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 16
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "shortest": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "precedence": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "analogy": [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      },
+      "priorities_different_from_both": 12,
+      "first_difference_example": {
+        "priority": [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ],
+        "selective": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "shortest": [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ],
+        "precedence": [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ],
+        "analogy": [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ]
+      },
+      "comparisons": {
+        "precedence": {
+          "different": 12,
+          "first_action_changed": 12,
+          "first_difference_by_position": [
+            12,
+            0,
+            0,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 16,
+          "first_action_changed": 16,
+          "first_difference_by_position": [
+            16,
+            0,
+            0,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 20,
+          "first_action_changed": 16,
+          "first_difference_by_position": [
+            16,
+            4,
+            0,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        }
+      ]
+    },
+    "B-34": {
+      "history": [
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "policies": {
+        "selective": {
+          "cost": [
+            6,
+            5
+          ],
+          "best": [
+            "1E4E&"
+          ],
+          "code": "1E4E&",
+          "viable_in_full_grammar": 77,
+          "same_minimum_width": [
+            "1E4E&"
+          ],
+          "without_last_observation": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "glas",
+              "truba",
+              "pljesak",
+              "korak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "truba",
+              "glas",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ],
+            [
+              2,
+              24,
+              11
+            ],
+            [
+              3,
+              144,
+              64
+            ]
+          ],
+          "learner": "0308da5bc2d995b19502203f64037eb0f82e9ab43e906e5dbbd6d9acfc2d8272",
+          "expression": "[w for w in DOMAIN if (any(w[0] == s['order'][0] for s in scores) and any(w[3] == s['order'][3] for s in scores))]",
+          "new_words": [
+            [
+              "glas",
+              "pljesak",
+              "truba",
+              "korak"
+            ],
+            [
+              "glas",
+              "truba",
+              "korak",
+              "pljesak"
+            ],
+            [
+              "korak",
+              "glas",
+              "truba",
+              "pljesak"
+            ]
+          ],
+          "novel_outputs": 11
+        },
+        "shortest": {
+          "cost": [
+            2,
+            12
+          ],
+          "best": [
+            "1E",
+            "4E"
+          ],
+          "code": "",
+          "viable_in_full_grammar": 77,
+          "same_minimum_width": [
+            "1E4E&"
+          ],
+          "without_last_observation": null,
+          "full": [
+            [
+              "glas",
+              "korak",
+              "truba",
+              "pljesak"
+            ]
+          ],
+          "rounds": [
+            [
+              1,
+              4,
+              2
+            ]
+          ],
+          "learner": null,
+          "new_words": [],
+          "novel_outputs": 0
+        }
+      },
+      "forecasts_matched_kolo_by_slot": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "focal": {
+        "priority": [
+          "korak",
+          "pljesak",
+          "glas",
+          "truba"
+        ],
+        "selective": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "shortest": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "precedence": [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        "analogy": [
+          "korak",
+          "pljesak",
+          "truba",
+          "glas"
+        ]
+      },
+      "priorities_different_from_both": 12,
+      "first_difference_example": {
+        "priority": [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        "selective": [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        "shortest": [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        "precedence": [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        "analogy": [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      },
+      "comparisons": {
+        "precedence": {
+          "different": 12,
+          "first_action_changed": 8,
+          "first_difference_by_position": [
+            8,
+            4,
+            0,
+            0
+          ]
+        },
+        "analogy": {
+          "different": 19,
+          "first_action_changed": 12,
+          "first_difference_by_position": [
+            12,
+            2,
+            5,
+            0
+          ]
+        },
+        "shortest": {
+          "different": 22,
+          "first_action_changed": 12,
+          "first_difference_by_position": [
+            12,
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "orders": [
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "korak",
+            "pljesak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "truba",
+            "pljesak",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "truba",
+            "pljesak",
+            "glas",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "glas",
+            "pljesak",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "truba",
+            "pljesak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "korak",
+            "pljesak",
+            "truba",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "glas",
+            "korak",
+            "truba"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "pljesak",
+            "glas",
+            "truba",
+            "korak"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "glas",
+            "korak"
+          ],
+          "selective": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "glas",
+            "pljesak",
+            "korak"
+          ],
+          "analogy": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "pljesak",
+            "truba",
+            "korak",
+            "glas"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ],
+          "selective": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "analogy": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ]
+        },
+        {
+          "priority": [
+            "pljesak",
+            "korak",
+            "truba",
+            "glas"
+          ],
+          "selective": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "shortest": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "precedence": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "analogy": [
+            "pljesak",
+            "korak",
+            "glas",
+            "truba"
+          ]
+        }
+      ]
+    }
+  },
+  "fixed_method_realizations": [
+    {
+      "source": "A",
+      "target": "A",
+      "code": "14&E",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A",
+      "target": "A-12",
+      "code": "14&E",
+      "words": [
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": false
+    },
+    {
+      "source": "A",
+      "target": "A-23",
+      "code": "14&E",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A",
+      "target": "A-34",
+      "code": "14&E",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "covers_kolo": false
+    },
+    {
+      "source": "A",
+      "target": "B",
+      "code": "14&E",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A",
+      "target": "B-12",
+      "code": "14&E",
+      "words": [
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": false
+    },
+    {
+      "source": "A",
+      "target": "B-23",
+      "code": "14&E",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A",
+      "target": "B-34",
+      "code": "14&E",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": false
+    },
+    {
+      "source": "A-12",
+      "target": "A",
+      "code": "1E4E&",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A-12",
+      "target": "A-12",
+      "code": "1E4E&",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A-12",
+      "target": "A-23",
+      "code": "1E4E&",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A-12",
+      "target": "A-34",
+      "code": "1E4E&",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "covers_kolo": false
+    },
+    {
+      "source": "A-12",
+      "target": "B",
+      "code": "1E4E&",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A-12",
+      "target": "B-12",
+      "code": "1E4E&",
+      "words": [
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": false
+    },
+    {
+      "source": "A-12",
+      "target": "B-23",
+      "code": "1E4E&",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": true
+    },
+    {
+      "source": "A-12",
+      "target": "B-34",
+      "code": "1E4E&",
+      "words": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "covers_kolo": true
+    }
+  ],
+  "changed_kolo": [
+    {
+      "outcome": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "code": "",
+      "best": [
+        "12&E",
+        "14&E",
+        "23&E",
+        "24&E",
+        "34&E"
+      ],
+      "opening": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "outcome": [
+        "glas",
+        "truba",
+        "pljesak",
+        "korak"
+      ],
+      "code": "12&E",
+      "best": [
+        "12&E"
+      ],
+      "opening": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "code": "14&E",
+      "best": [
+        "14&E"
+      ],
+      "opening": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "code": "14&E",
+      "best": [
+        "14&E"
+      ],
+      "opening": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "glas",
+        "pljesak",
+        "truba",
+        "korak"
+      ],
+      "code": "12&E",
+      "best": [
+        "12&E"
+      ],
+      "opening": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "code": "",
+      "best": [
+        "12&E",
+        "14&E",
+        "23&E",
+        "24&E",
+        "34&E"
+      ],
+      "opening": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "truba",
+        "glas",
+        "korak",
+        "pljesak"
+      ],
+      "code": "34&E",
+      "best": [
+        "34&E"
+      ],
+      "opening": [
+        "pljesak",
+        "glas",
+        "korak",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "truba",
+        "glas",
+        "pljesak",
+        "korak"
+      ],
+      "code": "",
+      "best": [],
+      "opening": [
+        "truba",
+        "glas",
+        "pljesak",
+        "korak"
+      ]
+    },
+    {
+      "outcome": [
+        "truba",
+        "korak",
+        "glas",
+        "pljesak"
+      ],
+      "code": "4E",
+      "best": [
+        "4E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "truba",
+        "korak",
+        "pljesak",
+        "glas"
+      ],
+      "code": "",
+      "best": [],
+      "opening": [
+        "truba",
+        "korak",
+        "pljesak",
+        "glas"
+      ]
+    },
+    {
+      "outcome": [
+        "truba",
+        "pljesak",
+        "glas",
+        "korak"
+      ],
+      "code": "2E",
+      "best": [
+        "2E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "truba",
+        "pljesak",
+        "korak",
+        "glas"
+      ],
+      "code": "23&E",
+      "best": [
+        "23&E"
+      ],
+      "opening": [
+        "pljesak",
+        "truba",
+        "korak",
+        "glas"
+      ]
+    },
+    {
+      "outcome": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ],
+      "code": "4E",
+      "best": [
+        "4E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "korak",
+        "glas",
+        "pljesak",
+        "truba"
+      ],
+      "code": "4E",
+      "best": [
+        "4E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ],
+      "code": "24&E",
+      "best": [
+        "24&E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "korak",
+        "truba",
+        "pljesak",
+        "glas"
+      ],
+      "code": "2E",
+      "best": [
+        "2E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ],
+      "code": "24&E",
+      "best": [
+        "24&E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "korak",
+        "pljesak",
+        "truba",
+        "glas"
+      ],
+      "code": "2E",
+      "best": [
+        "2E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "pljesak",
+        "glas",
+        "truba",
+        "korak"
+      ],
+      "code": "",
+      "best": [],
+      "opening": [
+        "pljesak",
+        "glas",
+        "truba",
+        "korak"
+      ]
+    },
+    {
+      "outcome": [
+        "pljesak",
+        "glas",
+        "korak",
+        "truba"
+      ],
+      "code": "34&E",
+      "best": [
+        "34&E"
+      ],
+      "opening": [
+        "pljesak",
+        "glas",
+        "korak",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "pljesak",
+        "truba",
+        "glas",
+        "korak"
+      ],
+      "code": "2E",
+      "best": [
+        "2E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "pljesak",
+        "truba",
+        "korak",
+        "glas"
+      ],
+      "code": "23&E",
+      "best": [
+        "23&E"
+      ],
+      "opening": [
+        "pljesak",
+        "truba",
+        "korak",
+        "glas"
+      ]
+    },
+    {
+      "outcome": [
+        "pljesak",
+        "korak",
+        "glas",
+        "truba"
+      ],
+      "code": "4E",
+      "best": [
+        "4E"
+      ],
+      "opening": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ]
+    },
+    {
+      "outcome": [
+        "pljesak",
+        "korak",
+        "truba",
+        "glas"
+      ],
+      "code": "",
+      "best": [],
+      "opening": [
+        "pljesak",
+        "korak",
+        "truba",
+        "glas"
+      ]
+    }
+  ],
+  "runs": {
+    "per_policy_or_comparator": 192,
+    "different_final_observations": 24,
+    "total": 792
+  },
+  "replay": "Both judgment and full replay passed for all executions."
+}

@@ -1,0 +1,17 @@
+{
+  "note": "The creator: the obstruction certificate, then the proposal derived from John's entry, then the governing event that carries the new chapter rule.",
+  "inputs": {
+    "context": [
+      "ending",
+      "priority",
+      "presence",
+      "played",
+      "acts",
+      "agreed"
+    ]
+  },
+  "returns": "Act",
+  "body": {
+    "result": "aspasia_next(ending, priority, presence, played, acts, agreed, MEMBERS, ACTIONS, DELTA_MODE, REQUIRE_CONSENSUS) if CAPABILITY in ['ordinary', 'extended'] else None"
+  }
+}

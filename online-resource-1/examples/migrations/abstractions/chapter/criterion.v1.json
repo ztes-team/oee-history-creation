@@ -1,0 +1,17 @@
+{
+  "note": "Every step must be one previously unused action of the chapter.",
+  "inputs": {
+    "context": [
+      "ending",
+      "priority",
+      "played"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "text"
+    }
+  },
+  "body": {
+    "result": "ending is not None and priority is not None and w in ACTIONS and w not in played"
+  }
+}

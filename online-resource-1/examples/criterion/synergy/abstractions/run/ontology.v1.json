@@ -1,0 +1,6 @@
+{
+  "note": "One execution of Seobe V for one coalition and one history, given by its profile and the SHA-256 of its record.",
+  "inputs": {"context": []},
+  "returns": "Run",
+  "boundary": true
+}

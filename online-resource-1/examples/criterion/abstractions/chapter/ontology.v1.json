@@ -1,0 +1,15 @@
+{
+  "note": "Alcibiades' execution. Version 1 proposes the opening word of a new chapter.",
+  "inputs": {
+    "context": [
+      "ending",
+      "priority",
+      "played",
+      "presence"
+    ]
+  },
+  "returns": "text",
+  "body": {
+    "result": "ending['entry'] if ending is not None and priority is not None and here(presence, 'alcibiades') and len(played) == 0 else None"
+  }
+}

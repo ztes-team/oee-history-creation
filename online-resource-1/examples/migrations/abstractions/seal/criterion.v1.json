@@ -1,0 +1,17 @@
+{
+  "note": "Preserve John's entry and record each action exactly once in its actual order.",
+  "inputs": {
+    "context": [
+      "ending",
+      "played",
+      "closed"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Opening"
+    }
+  },
+  "body": {
+    "result": "ending is not None and not closed and w['entry'] == ending['entry'] and w['order'] == played and sorted(played) == sorted(ACTIONS)"
+  }
+}

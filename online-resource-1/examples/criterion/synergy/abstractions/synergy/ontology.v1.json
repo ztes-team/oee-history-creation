@@ -1,0 +1,7 @@
+{
+  "note": "KPI: Harsanyi dividends and the interaction index of Grabisch and Roubens over all coalitions, for n_A and for G*. Not Yet until every run is recorded.",
+  "inputs": {"context": ["runs"]},
+  "returns": "json",
+  "requires": {"run": "RUNS"},
+  "body": {"result": "synergy_of(runs, AGENTS)"}
+}

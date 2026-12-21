@@ -1,0 +1,14 @@
+{
+  "note": "John silently records the line. The final image closes the first process.",
+  "inputs": {
+    "context": [
+      "scores",
+      "said",
+      "ending"
+    ]
+  },
+  "returns": "Ending",
+  "body": {
+    "result": "ending_of(scores, said, INSCRIPTION) if not ending and len(scores) == len(MOTIFS) and said else None"
+  }
+}

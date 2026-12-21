@@ -1,0 +1,109 @@
+{
+  "system": "seobe",
+  "title": "Seobe | Same final scene, different opening rules",
+  "abstractions": [
+    "scene",
+    "speech",
+    "epilogue",
+    "learn",
+    "priority",
+    "chapter",
+    "seal"
+  ],
+  "types": {
+    "Score": {
+      "record": {
+        "motif": "text",
+        "order": {
+          "list": "text"
+        }
+      }
+    },
+    "Ending": {
+      "record": {
+        "dance": "text",
+        "music": "text",
+        "inscription": "text",
+        "silent": "boolean",
+        "entry": "text",
+        "last_order": {
+          "list": "text"
+        }
+      }
+    },
+    "Revision": {
+      "record": {
+        "precedence": {
+          "list": {
+            "list": "text"
+          }
+        },
+        "specifications": {
+          "list": "specification"
+        }
+      }
+    },
+    "Opening": {
+      "record": {
+        "entry": "text",
+        "order": {
+          "list": "text"
+        }
+      }
+    }
+  },
+  "constants": {
+    "ACTIONS": [
+      "glas",
+      "truba",
+      "korak",
+      "pljesak"
+    ],
+    "MOTIFS": [
+      "zemlja",
+      "zora",
+      "kolo"
+    ],
+    "INSCRIPTION": "Smrt je samo varka ljudskih očiju."
+  },
+  "bindings": {
+    "scores": {
+      "from": "scene",
+      "select": "all"
+    },
+    "said": {
+      "from": "speech",
+      "select": "all"
+    },
+    "ending": {
+      "from": "epilogue",
+      "select": "last",
+      "default": null
+    },
+    "revised": {
+      "from": "learn",
+      "select": "exists"
+    },
+    "priority": {
+      "from": "priority",
+      "select": "last",
+      "default": null
+    },
+    "played": {
+      "from": "chapter",
+      "select": "all"
+    },
+    "closed": {
+      "from": "seal",
+      "select": "exists"
+    }
+  },
+  "plan": [
+    {
+      "phase": 1
+    },
+    {
+      "phase": 2
+    }
+  ]
+}

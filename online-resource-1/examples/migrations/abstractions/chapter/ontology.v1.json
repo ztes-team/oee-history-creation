@@ -1,0 +1,14 @@
+{
+  "note": "Version 1 repeats the last score, one action per invocation.",
+  "inputs": {
+    "context": [
+      "ending",
+      "priority",
+      "played"
+    ]
+  },
+  "returns": "text",
+  "body": {
+    "result": "ending['last_order'][len(played)] if ending and priority and len(played) < len(ACTIONS) else None"
+  }
+}

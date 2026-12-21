@@ -1,0 +1,15 @@
+{
+  "note": "Intersect demonstrated orders and compile a new executable chapter ontology.",
+  "inputs": {
+    "context": [
+      "scores",
+      "ending",
+      "revised",
+      "priority"
+    ]
+  },
+  "returns": "Revision",
+  "body": {
+    "result": "induce(scores, ACTIONS) if ending and not revised and priority is None else None"
+  }
+}

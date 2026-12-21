@@ -1,0 +1,17 @@
+{
+  "note": "The last score, Agathon's text, the music and the inscription must be preserved.",
+  "inputs": {
+    "context": [
+      "scores",
+      "said",
+      "ending"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Ending"
+    }
+  },
+  "body": {
+    "result": "not ending and len(scores) == len(MOTIFS) and len(said) == 1 and w['silent'] and w['entry'] == said[0] and w['last_order'] == scores[-1]['order'] and w['dance'] == 'closed' and w['music'] == 'Đurđevdan' and w['inscription'] == INSCRIPTION"
+  }
+}

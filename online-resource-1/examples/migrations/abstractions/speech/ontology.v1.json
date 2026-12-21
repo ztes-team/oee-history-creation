@@ -1,0 +1,8 @@
+{
+  "note": "Agathon's line at the boundary.",
+  "inputs": {
+    "context": []
+  },
+  "returns": "text",
+  "boundary": true
+}

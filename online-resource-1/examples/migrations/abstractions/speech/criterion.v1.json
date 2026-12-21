@@ -1,0 +1,16 @@
+{
+  "note": "A single nonempty line before the dance.",
+  "inputs": {
+    "context": [
+      "scores",
+      "said"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "text"
+    }
+  },
+  "body": {
+    "result": "len(scores) == 2 and not said and len(w.strip()) > 0"
+  }
+}

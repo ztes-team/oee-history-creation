@@ -1,0 +1,8 @@
+{
+  "note": "Agathon's line at the boundary, if he speaks it.",
+  "inputs": {
+    "context": []
+  },
+  "returns": "text",
+  "boundary": true
+}

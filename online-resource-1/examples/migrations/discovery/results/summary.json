@@ -1,0 +1,1290 @@
+{
+  "alphabet": [
+    "glas",
+    "truba",
+    "korak",
+    "pljesak"
+  ],
+  "priority": [
+    "korak",
+    "pljesak",
+    "glas",
+    "truba"
+  ],
+  "different_input_event": 16,
+  "epilogue_event": 19,
+  "same_projection": {
+    "dance": "closed",
+    "music": "Đurđevdan",
+    "inscription": "Smrt je samo varka ljudskih očiju.",
+    "silent": true,
+    "entry": "Smrti nema, ima samo seoba.",
+    "last_order": [
+      "glas",
+      "korak",
+      "truba",
+      "pljesak"
+    ]
+  },
+  "histories": {
+    "A": {
+      "governance_event": 20,
+      "ontology_address": "f7459198dfe0b2ea0027a8d613e31a4779bfaae648bc8452ae311090594b9564",
+      "criterion_address": "14f0dff2662fb8948b05fb84015b1c044611e95f5b5cc46f86fbfdf309a4350e",
+      "first_use": 22,
+      "body": {
+        "options": "ROLES[LAYOUT[len(played)]] if len(played) < len(LAYOUT) else []",
+        "ready": "[a for a in priority if a in options and a not in played]",
+        "result": "ready[0] if ready else None"
+      },
+      "substitutions": [
+        {
+          "glas": "glas",
+          "truba": "pljesak",
+          "korak": "korak",
+          "pljesak": "truba"
+        },
+        {
+          "glas": "glas",
+          "truba": "korak",
+          "korak": "truba",
+          "pljesak": "pljesak"
+        }
+      ],
+      "derivations": [
+        {
+          "word": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "parent": -1,
+          "via": -1
+        },
+        {
+          "word": [
+            "glas",
+            "pljesak",
+            "korak",
+            "truba"
+          ],
+          "parent": 0,
+          "via": 0
+        },
+        {
+          "word": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "parent": 0,
+          "via": 1
+        },
+        {
+          "word": [
+            "glas",
+            "pljesak",
+            "truba",
+            "korak"
+          ],
+          "parent": 1,
+          "via": 1
+        },
+        {
+          "word": [
+            "glas",
+            "korak",
+            "pljesak",
+            "truba"
+          ],
+          "parent": 2,
+          "via": 0
+        },
+        {
+          "word": [
+            "glas",
+            "truba",
+            "pljesak",
+            "korak"
+          ],
+          "parent": 3,
+          "via": 0
+        }
+      ],
+      "opening": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "opening_index": 4,
+      "schema": {
+        "ROLES": [
+          [
+            "glas"
+          ],
+          [
+            "korak",
+            "pljesak",
+            "truba"
+          ]
+        ],
+        "LAYOUT": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "unseen": [
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ]
+      ]
+    },
+    "B": {
+      "governance_event": 20,
+      "ontology_address": "55858cafa19a18de539d67b1bcf95a4a1b7bb06e54548c35b8c82fc84801d1f9",
+      "criterion_address": "14f0dff2662fb8948b05fb84015b1c044611e95f5b5cc46f86fbfdf309a4350e",
+      "first_use": 22,
+      "body": {
+        "options": "ROLES[LAYOUT[len(played)]] if len(played) < len(LAYOUT) else []",
+        "ready": "[a for a in priority if a in options and a not in played]",
+        "result": "ready[0] if ready else None"
+      },
+      "substitutions": [
+        {
+          "glas": "korak",
+          "truba": "truba",
+          "korak": "glas",
+          "pljesak": "pljesak"
+        },
+        {
+          "glas": "glas",
+          "truba": "korak",
+          "korak": "truba",
+          "pljesak": "pljesak"
+        }
+      ],
+      "derivations": [
+        {
+          "word": [
+            "glas",
+            "truba",
+            "korak",
+            "pljesak"
+          ],
+          "parent": -1,
+          "via": -1
+        },
+        {
+          "word": [
+            "korak",
+            "truba",
+            "glas",
+            "pljesak"
+          ],
+          "parent": 0,
+          "via": 0
+        },
+        {
+          "word": [
+            "glas",
+            "korak",
+            "truba",
+            "pljesak"
+          ],
+          "parent": 0,
+          "via": 1
+        },
+        {
+          "word": [
+            "truba",
+            "korak",
+            "glas",
+            "pljesak"
+          ],
+          "parent": 1,
+          "via": 1
+        },
+        {
+          "word": [
+            "korak",
+            "glas",
+            "truba",
+            "pljesak"
+          ],
+          "parent": 2,
+          "via": 0
+        },
+        {
+          "word": [
+            "truba",
+            "glas",
+            "korak",
+            "pljesak"
+          ],
+          "parent": 3,
+          "via": 0
+        }
+      ],
+      "opening": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ],
+      "opening_index": 4,
+      "schema": {
+        "ROLES": [
+          [
+            "glas",
+            "korak",
+            "truba"
+          ],
+          [
+            "pljesak"
+          ]
+        ],
+        "LAYOUT": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "unseen": [
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ]
+      ]
+    }
+  },
+  "common_orders": [
+    [
+      "glas",
+      "korak",
+      "truba",
+      "pljesak"
+    ],
+    [
+      "glas",
+      "truba",
+      "korak",
+      "pljesak"
+    ]
+  ],
+  "changed_first": 16,
+  "changed_sequence": 22,
+  "matches_original_by_history": {
+    "A": 24,
+    "B": 24
+  },
+  "orders": [
+    {
+      "priority": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "B": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "glas",
+        "truba",
+        "pljesak",
+        "korak"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "pljesak",
+        "korak"
+      ],
+      "B": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "B": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "B": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "glas",
+        "pljesak",
+        "truba",
+        "korak"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "truba",
+        "korak"
+      ],
+      "B": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "B": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "truba",
+        "glas",
+        "korak",
+        "pljesak"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "B": [
+        "truba",
+        "glas",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "truba",
+        "glas",
+        "pljesak",
+        "korak"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "pljesak",
+        "korak"
+      ],
+      "B": [
+        "truba",
+        "glas",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "truba",
+        "korak",
+        "glas",
+        "pljesak"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "B": [
+        "truba",
+        "korak",
+        "glas",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "truba",
+        "korak",
+        "pljesak",
+        "glas"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "B": [
+        "truba",
+        "korak",
+        "glas",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "truba",
+        "pljesak",
+        "glas",
+        "korak"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "pljesak",
+        "korak"
+      ],
+      "B": [
+        "truba",
+        "glas",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "truba",
+        "pljesak",
+        "korak",
+        "glas"
+      ],
+      "A": [
+        "glas",
+        "truba",
+        "pljesak",
+        "korak"
+      ],
+      "B": [
+        "truba",
+        "korak",
+        "glas",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "B": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "korak",
+        "glas",
+        "pljesak",
+        "truba"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "B": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "B": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "korak",
+        "truba",
+        "pljesak",
+        "glas"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "B": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "korak",
+        "pljesak",
+        "glas",
+        "truba"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "B": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "korak",
+        "pljesak",
+        "truba",
+        "glas"
+      ],
+      "A": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "B": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "pljesak",
+        "glas",
+        "truba",
+        "korak"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "truba",
+        "korak"
+      ],
+      "B": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "pljesak",
+        "glas",
+        "korak",
+        "truba"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "B": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "pljesak",
+        "truba",
+        "glas",
+        "korak"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "truba",
+        "korak"
+      ],
+      "B": [
+        "truba",
+        "glas",
+        "korak",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "pljesak",
+        "truba",
+        "korak",
+        "glas"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "truba",
+        "korak"
+      ],
+      "B": [
+        "truba",
+        "korak",
+        "glas",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "pljesak",
+        "korak",
+        "glas",
+        "truba"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "B": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ]
+    },
+    {
+      "priority": [
+        "pljesak",
+        "korak",
+        "truba",
+        "glas"
+      ],
+      "A": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "B": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ]
+    }
+  ],
+  "omissions": [
+    {
+      "encoding": "transitions",
+      "history": "A",
+      "omitted": "zemlja",
+      "retained": [
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "target": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "options": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ]
+      ],
+      "recovered": false,
+      "opening": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "original_opening": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "original_options": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "original_recovered": false
+    },
+    {
+      "encoding": "transitions",
+      "history": "B",
+      "omitted": "zemlja",
+      "retained": [
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "target": [
+        "glas",
+        "truba",
+        "korak",
+        "pljesak"
+      ],
+      "options": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ]
+      ],
+      "recovered": false,
+      "opening": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ],
+      "original_opening": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ],
+      "original_options": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "original_recovered": false
+    },
+    {
+      "encoding": "roles",
+      "history": "A",
+      "omitted": "zora",
+      "retained": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "target": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "options": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ]
+      ],
+      "recovered": false,
+      "opening": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "original_opening": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "original_options": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "original_recovered": false
+    },
+    {
+      "encoding": "roles",
+      "history": "B",
+      "omitted": "zora",
+      "retained": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "target": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ],
+      "options": [
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ]
+      ],
+      "recovered": false,
+      "opening": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "original_opening": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "original_options": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ]
+      ],
+      "original_recovered": false
+    },
+    {
+      "encoding": "roles",
+      "history": "A",
+      "omitted": "kolo",
+      "retained": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "target": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "options": [
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ],
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ]
+      ],
+      "recovered": false,
+      "opening": [
+        "glas",
+        "pljesak",
+        "korak",
+        "truba"
+      ],
+      "original_opening": [
+        "glas",
+        "korak",
+        "pljesak",
+        "truba"
+      ],
+      "original_options": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "truba",
+          "pljesak",
+          "korak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "pljesak",
+          "truba"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "truba",
+          "korak"
+        ],
+        [
+          "glas",
+          "pljesak",
+          "korak",
+          "truba"
+        ]
+      ],
+      "original_recovered": true
+    },
+    {
+      "encoding": "roles",
+      "history": "B",
+      "omitted": "kolo",
+      "retained": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "target": [
+        "glas",
+        "korak",
+        "truba",
+        "pljesak"
+      ],
+      "options": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "recovered": false,
+      "opening": [
+        "korak",
+        "truba",
+        "glas",
+        "pljesak"
+      ],
+      "original_opening": [
+        "korak",
+        "glas",
+        "truba",
+        "pljesak"
+      ],
+      "original_options": [
+        [
+          "glas",
+          "truba",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "glas",
+          "korak",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "glas",
+          "korak",
+          "pljesak"
+        ],
+        [
+          "truba",
+          "korak",
+          "glas",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "glas",
+          "truba",
+          "pljesak"
+        ],
+        [
+          "korak",
+          "truba",
+          "glas",
+          "pljesak"
+        ]
+      ],
+      "original_recovered": true
+    }
+  ],
+  "recovered": 0,
+  "original_recovered": 2,
+  "anonymous_matches": {
+    "A": 24,
+    "B": 24
+  },
+  "runs": 156,
+  "replay": "judgment-only and full replay passed for each ZTES execution",
+  "negative_checks_per_history": [
+    "foreign revision",
+    "criterion replacement",
+    "altered code",
+    "non-bijection",
+    "circular derivation",
+    "missing word",
+    "altered role"
+  ]
+}

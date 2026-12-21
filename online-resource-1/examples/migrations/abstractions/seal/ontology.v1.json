@@ -1,0 +1,14 @@
+{
+  "note": "Seal the first entry of the successor process.",
+  "inputs": {
+    "context": [
+      "ending",
+      "played",
+      "closed"
+    ]
+  },
+  "returns": "Opening",
+  "body": {
+    "result": "{'entry': ending['entry'], 'order': played} if ending and not closed and len(played) == len(ACTIONS) else None"
+  }
+}

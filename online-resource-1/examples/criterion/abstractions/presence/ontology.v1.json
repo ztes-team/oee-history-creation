@@ -1,0 +1,8 @@
+{
+  "note": "An agent enters or leaves the second process.",
+  "inputs": {
+    "context": []
+  },
+  "returns": "Presence",
+  "boundary": true
+}

@@ -1,0 +1,19 @@
+{
+  "system": "seobe-synergy",
+  "title": "Seobe V | Synergy of a configuration as a KPI abstraction",
+  "abstractions": ["run"],
+  "kpi": "synergy",
+  "types": {
+    "Run": {"record": {"history": "text", "coalition": {"list": "text"}, "profile": "json",
+                       "n_A": "integer", "goal": "boolean", "record": "text"}}
+  },
+  "constants": {
+    "AGENTS": ["aspasia", "pericles", "socrates", "alcibiades"],
+    "SEGMENT": ["chapter", "seal", "aspasia", "pericles", "socrates", "alcibiades", "consensus"],
+    "RUNS": 32
+  },
+  "bindings": {
+    "runs": {"from": "run", "select": "all"}
+  },
+  "plan": [{"phase": 1}, {"phase": 2}]
+}

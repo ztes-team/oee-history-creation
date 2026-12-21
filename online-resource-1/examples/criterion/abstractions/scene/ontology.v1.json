@@ -1,0 +1,8 @@
+{
+  "note": "One observed score per episode.",
+  "inputs": {
+    "context": []
+  },
+  "returns": "Score",
+  "boundary": true
+}

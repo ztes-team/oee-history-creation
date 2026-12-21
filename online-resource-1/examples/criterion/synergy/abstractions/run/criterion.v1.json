@@ -1,0 +1,5 @@
+{
+  "note": "Each coalition once per history; n_A is recomputed from the profile over the segment of the second process.",
+  "inputs": {"context": ["runs"], "candidate": {"name": "w", "type": "Run"}},
+  "body": {"result": "run_ok(w, runs, AGENTS, SEGMENT)"}
+}

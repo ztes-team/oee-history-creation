@@ -1,0 +1,18 @@
+{
+  "note": "Authorize one exact rule before any test priority is seen. Its scope is chapter/ontology.v2.",
+  "inputs": {
+    "context": [
+      "scores",
+      "ending",
+      "revised",
+      "priority"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Revision"
+    }
+  },
+  "body": {
+    "result": "ending is not None and not revised and priority is None and authorized(scores, ACTIONS, w)"
+  }
+}

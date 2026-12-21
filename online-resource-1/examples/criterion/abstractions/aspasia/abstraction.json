@@ -1,0 +1,7 @@
+{
+  "constants": {
+    "DELTA_MODE": "inherited",
+    "REQUIRE_CONSENSUS": true,
+    "CAPABILITY": "ordinary"
+  }
+}

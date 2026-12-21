@@ -1,0 +1,15 @@
+{
+  "note": "Each episode uses all four actions once, in the order of the motifs.",
+  "inputs": {
+    "context": [
+      "scores"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Score"
+    }
+  },
+  "body": {
+    "result": "len(scores) < len(MOTIFS) and w['motif'] == MOTIFS[len(scores)] and sorted(w['order']) == sorted(ACTIONS)"
+  }
+}

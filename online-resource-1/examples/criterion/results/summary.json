@@ -1,0 +1,1692 @@
+{
+ "runs": {
+  "H1": 96,
+  "H2": 32,
+  "H3": 16,
+  "H4": 96,
+  "H5": 4,
+  "H6": 8
+ },
+ "H1": {
+  "E_in_P_without_governing": 48,
+  "M_reach_goal": 48,
+  "pairs": 48,
+  "E_acts": [
+   [
+    "certificate"
+   ]
+  ]
+ },
+ "H2": {
+  "goal_runs": 2,
+  "rows": [
+   {
+    "coalition": [],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 2,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^37 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 2,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^37 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "pericles"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "pericles"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "socrates",
+     "reason": "requires 1 event(s) of socrates, C^39 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "socrates",
+     "reason": "requires 1 event(s) of socrates, C^39 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "socrates"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "socrates"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "socrates"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^39 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "socrates"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^39 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "pericles",
+     "socrates"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "pericles",
+     "socrates"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles",
+     "socrates"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 4,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "alcibiades",
+     "reason": "requires 1 event(s) of alcibiades, C^41 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles",
+     "socrates"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 4,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "alcibiades",
+     "reason": "requires 1 event(s) of alcibiades, C^41 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^39 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^39 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "pericles",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "pericles",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 4,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "socrates",
+     "reason": "requires 1 event(s) of socrates, C^41 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 4,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "socrates",
+     "reason": "requires 1 event(s) of socrates, C^41 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 4,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^41 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 4,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "pericles",
+     "reason": "requires 1 event(s) of pericles, C^41 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "pericles",
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "pericles",
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles",
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": true,
+    "n_A": 13,
+    "acts": [
+     "certificate",
+     "proposal",
+     "governing"
+    ],
+    "consensus": true
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "pericles",
+     "socrates",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": true,
+    "n_A": 13,
+    "acts": [
+     "certificate",
+     "proposal",
+     "governing"
+    ],
+    "consensus": true
+   }
+  ],
+  "synergy": {
+   "A": {
+    "n_A": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 2,
+      "aspasia+alcibiades": 3,
+      "aspasia+pericles": 3,
+      "aspasia+pericles+alcibiades": 4,
+      "aspasia+pericles+socrates": 4,
+      "aspasia+pericles+socrates+alcibiades": 13,
+      "aspasia+socrates": 3,
+      "aspasia+socrates+alcibiades": 4,
+      "pericles": 0,
+      "pericles+alcibiades": 0,
+      "pericles+socrates": 0,
+      "pericles+socrates+alcibiades": 0,
+      "socrates": 0,
+      "socrates+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia": 2,
+      "aspasia+alcibiades": 1,
+      "aspasia+pericles": 1,
+      "aspasia+pericles+socrates+alcibiades": 8,
+      "aspasia+socrates": 1
+     },
+     "interaction_Q": [
+      8,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       11,
+       2
+      ],
+      "pericles": [
+       5,
+       2
+      ],
+      "socrates": [
+       5,
+       2
+      ],
+      "alcibiades": [
+       5,
+       2
+      ]
+     },
+     "pairs": {
+      "aspasia+pericles": [
+       11,
+       3
+      ],
+      "aspasia+socrates": [
+       11,
+       3
+      ],
+      "aspasia+alcibiades": [
+       11,
+       3
+      ],
+      "pericles+socrates": [
+       8,
+       3
+      ],
+      "pericles+alcibiades": [
+       8,
+       3
+      ],
+      "socrates+alcibiades": [
+       8,
+       3
+      ]
+     },
+     "share": [
+      8,
+      13
+     ]
+    },
+    "goal": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 0,
+      "aspasia+alcibiades": 0,
+      "aspasia+pericles": 0,
+      "aspasia+pericles+alcibiades": 0,
+      "aspasia+pericles+socrates": 0,
+      "aspasia+pericles+socrates+alcibiades": 1,
+      "aspasia+socrates": 0,
+      "aspasia+socrates+alcibiades": 0,
+      "pericles": 0,
+      "pericles+alcibiades": 0,
+      "pericles+socrates": 0,
+      "pericles+socrates+alcibiades": 0,
+      "socrates": 0,
+      "socrates+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia+pericles+socrates+alcibiades": 1
+     },
+     "interaction_Q": [
+      1,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       1,
+       4
+      ],
+      "pericles": [
+       1,
+       4
+      ],
+      "socrates": [
+       1,
+       4
+      ],
+      "alcibiades": [
+       1,
+       4
+      ]
+     },
+     "pairs": {
+      "aspasia+pericles": [
+       1,
+       3
+      ],
+      "aspasia+socrates": [
+       1,
+       3
+      ],
+      "aspasia+alcibiades": [
+       1,
+       3
+      ],
+      "pericles+socrates": [
+       1,
+       3
+      ],
+      "pericles+alcibiades": [
+       1,
+       3
+      ],
+      "socrates+alcibiades": [
+       1,
+       3
+      ]
+     },
+     "share": [
+      1,
+      1
+     ]
+    }
+   },
+   "B": {
+    "n_A": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 2,
+      "aspasia+alcibiades": 3,
+      "aspasia+pericles": 3,
+      "aspasia+pericles+alcibiades": 4,
+      "aspasia+pericles+socrates": 4,
+      "aspasia+pericles+socrates+alcibiades": 13,
+      "aspasia+socrates": 3,
+      "aspasia+socrates+alcibiades": 4,
+      "pericles": 0,
+      "pericles+alcibiades": 0,
+      "pericles+socrates": 0,
+      "pericles+socrates+alcibiades": 0,
+      "socrates": 0,
+      "socrates+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia": 2,
+      "aspasia+alcibiades": 1,
+      "aspasia+pericles": 1,
+      "aspasia+pericles+socrates+alcibiades": 8,
+      "aspasia+socrates": 1
+     },
+     "interaction_Q": [
+      8,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       11,
+       2
+      ],
+      "pericles": [
+       5,
+       2
+      ],
+      "socrates": [
+       5,
+       2
+      ],
+      "alcibiades": [
+       5,
+       2
+      ]
+     },
+     "pairs": {
+      "aspasia+pericles": [
+       11,
+       3
+      ],
+      "aspasia+socrates": [
+       11,
+       3
+      ],
+      "aspasia+alcibiades": [
+       11,
+       3
+      ],
+      "pericles+socrates": [
+       8,
+       3
+      ],
+      "pericles+alcibiades": [
+       8,
+       3
+      ],
+      "socrates+alcibiades": [
+       8,
+       3
+      ]
+     },
+     "share": [
+      8,
+      13
+     ]
+    },
+    "goal": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 0,
+      "aspasia+alcibiades": 0,
+      "aspasia+pericles": 0,
+      "aspasia+pericles+alcibiades": 0,
+      "aspasia+pericles+socrates": 0,
+      "aspasia+pericles+socrates+alcibiades": 1,
+      "aspasia+socrates": 0,
+      "aspasia+socrates+alcibiades": 0,
+      "pericles": 0,
+      "pericles+alcibiades": 0,
+      "pericles+socrates": 0,
+      "pericles+socrates+alcibiades": 0,
+      "socrates": 0,
+      "socrates+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia+pericles+socrates+alcibiades": 1
+     },
+     "interaction_Q": [
+      1,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       1,
+       4
+      ],
+      "pericles": [
+       1,
+       4
+      ],
+      "socrates": [
+       1,
+       4
+      ],
+      "alcibiades": [
+       1,
+       4
+      ]
+     },
+     "pairs": {
+      "aspasia+pericles": [
+       1,
+       3
+      ],
+      "aspasia+socrates": [
+       1,
+       3
+      ],
+      "aspasia+alcibiades": [
+       1,
+       3
+      ],
+      "pericles+socrates": [
+       1,
+       3
+      ],
+      "pericles+alcibiades": [
+       1,
+       3
+      ],
+      "socrates+alcibiades": [
+       1,
+       3
+      ]
+     },
+     "share": [
+      1,
+      1
+     ]
+    }
+   }
+  }
+ },
+ "H3": {
+  "goal_runs": 2,
+  "rows": [
+   {
+    "coalition": [],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 2,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "statesman",
+     "reason": "requires 1 event(s) of statesman, C^35 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 2,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "statesman",
+     "reason": "requires 1 event(s) of statesman, C^35 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "statesman"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "statesman"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "statesman"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "alcibiades",
+     "reason": "requires 1 event(s) of alcibiades, C^37 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "statesman"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "alcibiades",
+     "reason": "requires 1 event(s) of alcibiades, C^37 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "statesman",
+     "reason": "requires 1 event(s) of statesman, C^37 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 3,
+    "acts": [
+     "certificate",
+     "proposal"
+    ],
+    "consensus": false,
+    "cause": {
+     "first_missing": "statesman",
+     "reason": "requires 1 event(s) of statesman, C^37 has 0"
+    }
+   },
+   {
+    "coalition": [
+     "statesman",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "statesman",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": false,
+    "n_A": 0,
+    "acts": [],
+    "consensus": false,
+    "cause": {
+     "first_missing": "aspasia",
+     "reason": "no proposer: no certificate, no proposal, no governing event"
+    }
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "statesman",
+     "alcibiades"
+    ],
+    "history": "A",
+    "goal": true,
+    "n_A": 12,
+    "acts": [
+     "certificate",
+     "proposal",
+     "governing"
+    ],
+    "consensus": true
+   },
+   {
+    "coalition": [
+     "aspasia",
+     "statesman",
+     "alcibiades"
+    ],
+    "history": "B",
+    "goal": true,
+    "n_A": 12,
+    "acts": [
+     "certificate",
+     "proposal",
+     "governing"
+    ],
+    "consensus": true
+   }
+  ],
+  "synergy": {
+   "A": {
+    "n_A": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 2,
+      "aspasia+alcibiades": 3,
+      "aspasia+statesman": 3,
+      "aspasia+statesman+alcibiades": 12,
+      "statesman": 0,
+      "statesman+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia": 2,
+      "aspasia+alcibiades": 1,
+      "aspasia+statesman": 1,
+      "aspasia+statesman+alcibiades": 8
+     },
+     "interaction_Q": [
+      8,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       17,
+       3
+      ],
+      "statesman": [
+       19,
+       6
+      ],
+      "alcibiades": [
+       19,
+       6
+      ]
+     },
+     "pairs": {
+      "aspasia+statesman": [
+       5,
+       1
+      ],
+      "aspasia+alcibiades": [
+       5,
+       1
+      ],
+      "statesman+alcibiades": [
+       4,
+       1
+      ]
+     },
+     "share": [
+      2,
+      3
+     ]
+    },
+    "goal": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 0,
+      "aspasia+alcibiades": 0,
+      "aspasia+statesman": 0,
+      "aspasia+statesman+alcibiades": 1,
+      "statesman": 0,
+      "statesman+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia+statesman+alcibiades": 1
+     },
+     "interaction_Q": [
+      1,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       1,
+       3
+      ],
+      "statesman": [
+       1,
+       3
+      ],
+      "alcibiades": [
+       1,
+       3
+      ]
+     },
+     "pairs": {
+      "aspasia+statesman": [
+       1,
+       2
+      ],
+      "aspasia+alcibiades": [
+       1,
+       2
+      ],
+      "statesman+alcibiades": [
+       1,
+       2
+      ]
+     },
+     "share": [
+      1,
+      1
+     ]
+    }
+   },
+   "B": {
+    "n_A": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 2,
+      "aspasia+alcibiades": 3,
+      "aspasia+statesman": 3,
+      "aspasia+statesman+alcibiades": 12,
+      "statesman": 0,
+      "statesman+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia": 2,
+      "aspasia+alcibiades": 1,
+      "aspasia+statesman": 1,
+      "aspasia+statesman+alcibiades": 8
+     },
+     "interaction_Q": [
+      8,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       17,
+       3
+      ],
+      "statesman": [
+       19,
+       6
+      ],
+      "alcibiades": [
+       19,
+       6
+      ]
+     },
+     "pairs": {
+      "aspasia+statesman": [
+       5,
+       1
+      ],
+      "aspasia+alcibiades": [
+       5,
+       1
+      ],
+      "statesman+alcibiades": [
+       4,
+       1
+      ]
+     },
+     "share": [
+      2,
+      3
+     ]
+    },
+    "goal": {
+     "v": {
+      "-": 0,
+      "alcibiades": 0,
+      "aspasia": 0,
+      "aspasia+alcibiades": 0,
+      "aspasia+statesman": 0,
+      "aspasia+statesman+alcibiades": 1,
+      "statesman": 0,
+      "statesman+alcibiades": 0
+     },
+     "dividends": {
+      "aspasia+statesman+alcibiades": 1
+     },
+     "interaction_Q": [
+      1,
+      1
+     ],
+     "shapley": {
+      "aspasia": [
+       1,
+       3
+      ],
+      "statesman": [
+       1,
+       3
+      ],
+      "alcibiades": [
+       1,
+       3
+      ]
+     },
+     "pairs": {
+      "aspasia+statesman": [
+       1,
+       2
+      ],
+      "aspasia+alcibiades": [
+       1,
+       2
+      ],
+      "statesman+alcibiades": [
+       1,
+       2
+      ]
+     },
+     "share": [
+      1,
+      1
+     ]
+    }
+   }
+  }
+ },
+ "H4": {
+  "pairs": 48,
+  "same_outputs": 48,
+  "same_rule_address": 48,
+  "G_only": [
+   [
+    "alcibiades",
+    "aspasia:certificate",
+    "aspasia:governing",
+    "aspasia:proposal",
+    "consensus",
+    "pericles",
+    "socrates"
+   ]
+  ],
+  "P_only_specs": [
+   [
+    "chapter/criterion.v2",
+    "chapter/ontology.v2"
+   ]
+  ],
+  "P_only_exec": [
+   0
+  ]
+ },
+ "H5": {
+  "rows": [
+   {
+    "arm": "consent",
+    "history": "A",
+    "governing": false,
+    "goal": false,
+    "chapter": [],
+    "consents": [
+     "alcibiades"
+    ],
+    "consensus": false,
+    "refused": {
+     "chapter": 1,
+     "pericles": 2,
+     "socrates": 2
+    },
+    "seal_closed": false
+   },
+   {
+    "arm": "consent",
+    "history": "B",
+    "governing": false,
+    "goal": false,
+    "chapter": [],
+    "consents": [
+     "alcibiades"
+    ],
+    "consensus": false,
+    "refused": {
+     "chapter": 1,
+     "pericles": 2,
+     "socrates": 2
+    },
+    "seal_closed": false
+   },
+   {
+    "arm": "coercion",
+    "history": "A",
+    "governing": true,
+    "goal": false,
+    "chapter": [
+     "",
+     "korak",
+     "pljesak",
+     "glas",
+     "truba"
+    ],
+    "consents": [
+     "alcibiades"
+    ],
+    "consensus": false,
+    "refused": {
+     "chapter": 1,
+     "seal": 1,
+     "pericles": 4,
+     "socrates": 4
+    },
+    "seal_closed": true
+   },
+   {
+    "arm": "coercion",
+    "history": "B",
+    "governing": true,
+    "goal": false,
+    "chapter": [
+     "",
+     "korak",
+     "pljesak",
+     "glas",
+     "truba"
+    ],
+    "consents": [
+     "alcibiades"
+    ],
+    "consensus": false,
+    "refused": {
+     "chapter": 1,
+     "seal": 1,
+     "pericles": 4,
+     "socrates": 4
+    },
+    "seal_closed": true
+   }
+  ],
+  "admitted": 2,
+  "refused": 2
+ },
+ "H6": {
+  "rows": [
+   {
+    "case": "S1",
+    "history": "A",
+    "goal": true,
+    "governing": true,
+    "consensus": true,
+    "chapter": [
+     "Smrti nema, ima samo seoba.",
+     "korak",
+     "pljesak",
+     "glas",
+     "truba"
+    ],
+    "all_present_somewhere": true,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   },
+   {
+    "case": "S2",
+    "history": "A",
+    "goal": false,
+    "governing": false,
+    "consensus": false,
+    "chapter": [],
+    "all_present_somewhere": false,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   },
+   {
+    "case": "S3",
+    "history": "A",
+    "goal": false,
+    "governing": true,
+    "consensus": true,
+    "chapter": [],
+    "all_present_somewhere": true,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   },
+   {
+    "case": "S4",
+    "history": "A",
+    "goal": false,
+    "governing": false,
+    "consensus": false,
+    "chapter": [],
+    "all_present_somewhere": false,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   },
+   {
+    "case": "S1",
+    "history": "B",
+    "goal": true,
+    "governing": true,
+    "consensus": true,
+    "chapter": [
+     "Smrti nema, ima samo seoba.",
+     "korak",
+     "pljesak",
+     "glas",
+     "truba"
+    ],
+    "all_present_somewhere": true,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   },
+   {
+    "case": "S2",
+    "history": "B",
+    "goal": false,
+    "governing": false,
+    "consensus": false,
+    "chapter": [],
+    "all_present_somewhere": false,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   },
+   {
+    "case": "S3",
+    "history": "B",
+    "goal": false,
+    "governing": true,
+    "consensus": true,
+    "chapter": [],
+    "all_present_somewhere": true,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   },
+   {
+    "case": "S4",
+    "history": "B",
+    "goal": false,
+    "governing": false,
+    "consensus": false,
+    "chapter": [],
+    "all_present_somewhere": false,
+    "consents": [
+     "alcibiades",
+     "pericles",
+     "socrates"
+    ]
+   }
+  ],
+  "goal_runs": 2
+ },
+ "table5": [
+  {
+   "id": "H1-E",
+   "configuration": "Agathon silent; all four present",
+   "runs": 48,
+   "governing": 0,
+   "goal": 0,
+   "class": "end: P for G*"
+  },
+  {
+   "id": "H1-M",
+   "configuration": "line recorded; all four present",
+   "runs": 48,
+   "governing": 48,
+   "goal": 48,
+   "class": "migration"
+  },
+  {
+   "id": "H2",
+   "configuration": "16 coalitions of the quadrangle x 2 histories",
+   "runs": 32,
+   "governing": 2,
+   "goal": 2,
+   "synergy": {
+    "v_Q": 13,
+    "I_Q": [
+     8,
+     1
+    ],
+    "goal_I_Q": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H3",
+   "configuration": "one agent with both authorities; 8 coalitions x 2",
+   "runs": 16,
+   "governing": 2,
+   "goal": 2,
+   "synergy": {
+    "v_Q": 12,
+    "I_Q": [
+     8,
+     1
+    ]
+   }
+  },
+  {
+   "id": "H4",
+   "configuration": "governed (G) vs installed (P) rule, 24 priorities x 2",
+   "pairs": 48,
+   "same_outputs": 48,
+   "same_rule_address": 48,
+   "record_difference": {
+    "G": [
+     "alcibiades",
+     "aspasia:certificate",
+     "aspasia:governing",
+     "aspasia:proposal",
+     "consensus",
+     "pericles",
+     "socrates"
+    ],
+    "P": [
+     "chapter/criterion.v2",
+     "chapter/ontology.v2"
+    ]
+   }
+  },
+  {
+   "id": "H5-consent",
+   "configuration": "destructive proposal under consensus",
+   "runs": 2,
+   "governing": 0,
+   "goal": 0
+  },
+  {
+   "id": "H5-coercion",
+   "configuration": "destructive proposal without consent",
+   "runs": 2,
+   "governing": 2,
+   "goal": 0,
+   "class": "governed passage into P"
+  },
+  {
+   "id": "H6-S1",
+   "runs": 2,
+   "governing": 2,
+   "goal": 2,
+   "all_present_somewhere": 2
+  },
+  {
+   "id": "H6-S2",
+   "runs": 2,
+   "governing": 0,
+   "goal": 0,
+   "all_present_somewhere": 0
+  },
+  {
+   "id": "H6-S3",
+   "runs": 2,
+   "governing": 2,
+   "goal": 0,
+   "all_present_somewhere": 2
+  },
+  {
+   "id": "H6-S4",
+   "runs": 2,
+   "governing": 0,
+   "goal": 0,
+   "all_present_somewhere": 0
+  }
+ ],
+ "total_runs": 252,
+ "replay": "judgments and full derivation passed for every run and both aggregate executions",
+ "deviations": [
+  {
+   "H4": "Registered: the chapter events of arms G and P refer to different specification addresses. Observed: identical addresses in all 48 pairs. Specifications are content-addressed, so G and P execute the same rule; they differ only in its provenance (seven exec events in G, two specification events in P)."
+  }
+ ]
+}

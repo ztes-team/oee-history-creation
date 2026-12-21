@@ -1,0 +1,16 @@
+{
+  "note": "Consent to the proposed rule, once, while present.",
+  "inputs": {
+    "context": [
+      "ending",
+      "presence",
+      "acts",
+      "mine",
+      "clock"
+    ]
+  },
+  "returns": "Consent",
+  "body": {
+    "result": "consent_next(AGENT, AUTHORITY, ending, presence, acts, mine, clock) if CAPABILITY in ['ordinary', 'extended'] else None"
+  }
+}

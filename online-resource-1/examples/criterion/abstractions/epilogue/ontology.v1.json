@@ -1,0 +1,14 @@
+{
+  "note": "John records what the criterion admits: the line if it was spoken, silence otherwise. The final image closes the first process.",
+  "inputs": {
+    "context": [
+      "scores",
+      "said",
+      "ending"
+    ]
+  },
+  "returns": "Ending",
+  "body": {
+    "result": "ending_of(scores, said, INSCRIPTION) if not ending and len(scores) == len(MOTIFS) else None"
+  }
+}

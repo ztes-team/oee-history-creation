@@ -1,0 +1,5 @@
+{
+  "note": "The indicator is computed again from the recorded runs.",
+  "inputs": {"context": ["runs"], "candidate": {"name": "w", "type": "json"}},
+  "body": {"result": "len(runs) == RUNS and w == synergy_of(runs, AGENTS)"}
+}

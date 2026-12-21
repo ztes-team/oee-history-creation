@@ -1,0 +1,10 @@
+{
+  "note": "Bind a fresh preference order for the new chapter.",
+  "inputs": {
+    "context": []
+  },
+  "returns": {
+    "list": "text"
+  },
+  "boundary": true
+}
