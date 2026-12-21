@@ -1,0 +1,3 @@
+# Online Resource 1 is kept byte for byte as published with the paper: its checkers verify
+# SHA-256 digests, so no line endings may be converted on checkout.
+online-resource-1/** -text
