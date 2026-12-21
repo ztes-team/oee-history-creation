@@ -52,10 +52,25 @@ together they take about two minutes.
 |---|---|
 | [`online-resource-1/`](online-resource-1/README.md) | Online Resource 1 of the paper, byte for byte: Seobe I–IV (`examples/migrations/`), Seobe V (`examples/criterion/`), the checkers, the digest list and ZTES Minimal 0.1.4 (`vendor/`) |
 | [`theory/`](theory/README.md) | The concepts of the paper as one system: statements, dependencies, status (adopted, introduced, reading, executed), regimes and open questions |
+| [`experiments/e1-simultaneity/`](experiments/e1-simultaneity/README.md) | E1, simultaneity against capability: the quadrangle in ticks with random presence and capability as speed of work; exact probabilities for 180 conditions and 3,600 recorded runs |
 
 `online-resource-1/` is never edited in place: a new version of the supplement replaces it whole,
 with its own digest list. Further studies enter as new folders, each with a design committed before
 its first run.
+
+## Studies beyond the paper
+
+**E1: simultaneity against capability.** In Seobe V capability was a recorded constant. In E1 it is a
+speed of work, presence is random, and the more capable may be present for a shorter time. Without
+that trade-off, capability decides only at intermediate overlap: at ρ = 0.60 the probability of
+reaching G\* rises from 0.035 to 0.998 with Socrates' speed, while at ρ = 0.30 even the fastest
+reaches it in 5.5 % of schedules. With the trade-off, the best configuration is moderately capable,
+and less so the more common time there is. All registered predictions hold.
+[Results](experiments/e1-simultaneity/README.md) · [registered design](experiments/e1-simultaneity/DESIGN.md)
+
+```
+python experiments/e1-simultaneity/check_e1.py     # offline, about 5 s, no packages
+```
 
 ## Related repositories
 

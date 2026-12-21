@@ -19,6 +19,8 @@ this repository as separate studies, each with a design committed before its fir
 - Definition 5 counts only governing events and does not measure how much freedom an event gives.
 - Consent is defined as an event admitted under the criterion of its giver, and simultaneity as
   presence of all members on one prefix of the record; neither is yet given a measure.
+  [E1](../experiments/e1-simultaneity/README.md) studies how much capability can make up for a lack
+  of simultaneity, in the model.
 
 ## From Section 12
 
