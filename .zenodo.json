@@ -5,10 +5,9 @@
   "version": "1.0.0",
   "description": "Seobe (Migrations) is the executable instance of the paper \"An Ontology of History and Creation for Evolutionary AI Systems\", run on ZTES Minimal 0.1.4, the zero-tier execution substrate of the OEE calculus: every run is recorded in one append-only record and replays. Seobe I-IV show that supplied, selected and synthesized learners agree on every test under the 24 priority orders while the record shows which learner was installed (Table 4 of the paper). In Seobe V the eschatological criterion itself is transformed: the governing event is admitted only with the consent of three authorities and with all four agents present on one prefix, and the value of the goal lies wholly in the synergy of the full configuration, computed as a KPI abstraction from Harsanyi dividends (Table 5). The repository holds Online Resource 1 of the paper byte for byte, with offline checks of Tables 4 and 5 that need no installation, and the concepts of the paper arranged by dependency and status. The scores are synthetic; no data of performers or audience members are included. Code is under the MIT license; records, results and documentation are under CC BY 4.0 (LICENSE-DATA.md).",
   "creators": [
-    {"name": "Radenković, Miloš", "affiliation": "School of Computing, Union University, Belgrade", "orcid": "0000-0002-1708-9799"},
-    {"name": "Labus, Aleksandra", "affiliation": "University of Belgrade, FON", "orcid": "0000-0002-7716-5845"},
-    {"name": "Prokhorov, Sergei", "affiliation": "S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow", "orcid": "0000-0002-1874-8602"},
-    {"name": "Radenković, Božidar", "affiliation": "University of Belgrade, FON", "orcid": "0000-0003-2111-7788"}
+    {
+      "name": "ZTES team"
+    }
   ],
   "keywords": [
     "Zero Tier Execution Substrate (ZTES)",
@@ -29,9 +28,25 @@
     "Radenković, M., Radosavljević, N., Labus, A., Prokhorov, S., Radenković, B. (2026). Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive agents. Facta Universitatis, Series: Electronics and Energetics, 39(4), 723-765. DOI 10.2298/FUEE2604723R"
   ],
   "related_identifiers": [
-    {"identifier": "10.5281/zenodo.25256193", "relation": "requires", "resource_type": "software"},
-    {"identifier": "10.5281/zenodo.24665076", "relation": "references", "resource_type": "publication-preprint"},
-    {"identifier": "10.3390/systems14050547", "relation": "references", "resource_type": "publication-article"},
-    {"identifier": "https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966", "relation": "references", "resource_type": "publication-article"}
+    {
+      "identifier": "10.5281/zenodo.25256193",
+      "relation": "requires",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24665076",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.3390/systems14050547",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
   ]
 }

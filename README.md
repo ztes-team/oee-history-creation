@@ -93,6 +93,17 @@ python experiments/e1-simultaneity/check_e1.py     # offline, about 5 s, no pack
 - Škarić M, Ivanović A, Radenković M, Prokhorov S, Labus A, Radenković B (2026). A Calculus of
   Execution for Interacting Binary Relations. Version 6. https://doi.org/10.5281/zenodo.24665076
 
+## Authors
+
+ZTES team, the authors of [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): Milan Škarić and
+Aleksandar Ivanović (Enon Solutions, Belgrade), Miloš Radenković (School of Computing, Union
+University, Belgrade), Sergei Prokhorov (S.I. Vavilov Institute for the History of Science and
+Technology, Russian Academy of Sciences, Moscow), Aleksandra Labus and Božidar Radenković
+(University of Belgrade, FON).
+
+Parts of the code and documentation were prepared with the help of AI assistants (Claude,
+ChatGPT); the authors reviewed all changes and are responsible for them.
+
 ## License and citation
 
 Code is under the [MIT License](LICENSE); records, results and documentation are under CC BY 4.0
