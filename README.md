@@ -53,6 +53,8 @@ together they take about two minutes.
 | [`online-resource-1/`](online-resource-1/README.md) | Online Resource 1 of the paper, byte for byte: Seobe I–IV (`examples/migrations/`), Seobe V (`examples/criterion/`), the checkers, the digest list and ZTES Minimal 0.1.4 (`vendor/`) |
 | [`theory/`](theory/README.md) | The concepts of the paper as one system: statements, dependencies, status (adopted, introduced, reading, executed), regimes and open questions |
 | [`experiments/e1-simultaneity/`](experiments/e1-simultaneity/README.md) | E1, simultaneity against capability: the quadrangle in ticks with random presence and capability as speed of work; exact probabilities for 180 conditions and 3,600 recorded runs |
+| [`experiments/z1-golden-age/`](experiments/z1-golden-age/README.md) | Z1, the golden age as a process of Aspasia's quadrangle: founding, works, succession, window and halt; 12 conditions, 1,200 recorded runs (preliminary) |
+| [`experiments/z2-concentration/`](experiments/z2-concentration/README.md) | Z2, concentration of synergy and Aspasia's capacity: foresight and preparation, with a superadditive control; 72 conditions, 1,440 recorded runs (preliminary) |
 
 `online-resource-1/` is never edited in place: a new version of the supplement replaces it whole,
 with its own digest list. Further studies enter as new folders, each with a design committed before
@@ -70,6 +72,19 @@ and less so the more common time there is. All registered predictions hold.
 
 ```
 python experiments/e1-simultaneity/check_e1.py     # offline, about 5 s, no packages
+```
+
+**Z1 and Z2: the golden age as a process (preliminary).** Aspasia's quadrangle is one abstraction; the
+process it generates, the golden age, has a founding, works, holders who come and go, and a halt. Z1
+produces a finite window, a rare second window and the class of the halt, but most of the synergy
+comes from pair works. In Z2 Aspasia's foresight and preparation raise the share of the quadrangle to
+just under one half under equal weights, and only when the four roles have full succession and an
+anticipation is recorded. [Z1](experiments/z1-golden-age/README.md) ·
+[Z2](experiments/z2-concentration/README.md)
+
+```
+python experiments/z1-golden-age/check_z1.py       # offline, about 20 s, no packages
+python experiments/z2-concentration/check_z2.py    # offline, about 1.5 min, no packages
 ```
 
 ## Related repositories
