@@ -5,7 +5,9 @@ and returns every work, the windows, the halt, the cause and the class of the en
 window, and the cumulative synergy under both weightings. Plain Python, no packages.
 """
 import hashlib
+import math
 import random
+from fractions import Fraction
 
 T = 100
 ROLES = ("T", "P", "F", "I")
@@ -17,8 +19,9 @@ WORKS = (("transformation", ("T", "P", "F", "I"), 7),     # in the order of Aspa
          ("transfer", ("T", "I"), 4))
 CONFIG = {k: m for k, m, _ in WORKS}
 LENGTH = {k: d for k, _, d in WORKS}
-WEIGHTS = {"equal": {"transformation": 0.25, "logos": 0.25, "legitimacy": 0.25, "transfer": 0.25},
-           "control": {"transformation": 0.5, "logos": 1 / 6, "legitimacy": 1 / 6, "transfer": 1 / 6}}
+WEIGHTS12 = {"equal": {"transformation": 3, "logos": 3, "legitimacy": 3, "transfer": 3},   # in twelfths
+             "control": {"transformation": 6, "logos": 2, "legitimacy": 2, "transfer": 2}}
+WEIGHTS = {name: {k: Fraction(v, 12) for k, v in wt.items()} for name, wt in WEIGHTS12.items()}
 PIS = (0.0, 0.5, 1.0)
 KAPPAS = (0.5, 1.0)
 ANTICIPATION = (False, True)
@@ -159,9 +162,9 @@ def summarize(holders, m, ivs, works, anticipation):
     for name, wt in WEIGHTS.items():
         sigma = sum(wt[w["kind"]] for w in done)
         share = {r: sum(wt[w["kind"]] / len(CONFIG[w["kind"]]) for w in done if r in CONFIG[w["kind"]]) for r in ROLES}
-        out[f"sigma_{name}"] = round(sigma, 12)
-        out[f"shapley_{name}"] = {r: round(v, 12) for r, v in share.items()}
-        out[f"sigma_transformation_{name}"] = round(sum(wt["transformation"] for w in trans), 12)
+        out[f"sigma_{name}"] = round(float(sigma), 12)       # exact sums, one rounding
+        out[f"shapley_{name}"] = {r: round(float(v), 12) for r, v in share.items()}
+        out[f"sigma_transformation_{name}"] = round(float(sum(wt["transformation"] for w in trans)), 12)
     out["counts"] = {k: sum(1 for w in done if w["kind"] == k) for k in CONFIG}
     return out
 
@@ -175,19 +178,19 @@ def run(cond, i):
 def frequencies(cond, n=N_ORACLE):
     """The quantities reported for one condition, over n seeds."""
     f = {"n": n, "founding": 0, "second_window": 0, "class": {"end": 0, "migration": 0, "open": 0},
-         "cause": {}, "length": [], "sigma_equal": 0.0, "sigma_control": 0.0,
+         "cause": {}, "length": [], "sigma_equal": [], "sigma_control": [],
          "share_transformation_equal": [], "share_transformation_control": [],
-         "shapley_equal": dict.fromkeys(ROLES, 0.0), "aspasia_largest": 0, "runs_with_works": 0}
+         "shapley_equal": {r: [] for r in ROLES}, "aspasia_largest": 0, "runs_with_works": 0}
     for i in range(n):
         _, r = run(cond, i)
         if r["works"]:
             f["runs_with_works"] += 1
         for name in ("equal", "control"):
-            f[f"sigma_{name}"] += r[f"sigma_{name}"]
+            f[f"sigma_{name}"].append(r[f"sigma_{name}"])
             if r[f"sigma_{name}"] > 0:
                 f[f"share_transformation_{name}"].append(r[f"sigma_transformation_{name}"] / r[f"sigma_{name}"])
         for role in ROLES:
-            f["shapley_equal"][role] += r["shapley_equal"][role]
+            f["shapley_equal"][role].append(r["shapley_equal"][role])
         sh = r["shapley_equal"]
         if r["sigma_equal"] > 0 and all(sh["T"] >= sh[x] for x in ROLES):
             f["aspasia_largest"] += 1
@@ -205,9 +208,9 @@ def frequencies(cond, n=N_ORACLE):
            "class_given_first": {k: v / f["founding"] for k, v in f["class"].items()} if f["founding"] else {},
            "cause_given_first": {k: v / f["founding"] for k, v in sorted(f["cause"].items())} if f["founding"] else {},
            "first_window_length": ({"median": L[len(L) // 2], "q10": L[len(L) // 10], "q90": L[(9 * len(L)) // 10], "mean": sum(L) / len(L)} if L else None),
-           "mean_sigma_equal": f["sigma_equal"] / n, "mean_sigma_control": f["sigma_control"] / n,
-           "mean_share_transformation_equal": (sum(f["share_transformation_equal"]) / len(f["share_transformation_equal"])) if f["share_transformation_equal"] else 0.0,
-           "mean_share_transformation_control": (sum(f["share_transformation_control"]) / len(f["share_transformation_control"])) if f["share_transformation_control"] else 0.0,
-           "mean_shapley_equal": {r: v / n for r, v in f["shapley_equal"].items()},
+           "mean_sigma_equal": math.fsum(f["sigma_equal"]) / n, "mean_sigma_control": math.fsum(f["sigma_control"]) / n,
+           "mean_share_transformation_equal": (math.fsum(f["share_transformation_equal"]) / len(f["share_transformation_equal"])) if f["share_transformation_equal"] else 0.0,
+           "mean_share_transformation_control": (math.fsum(f["share_transformation_control"]) / len(f["share_transformation_control"])) if f["share_transformation_control"] else 0.0,
+           "mean_shapley_equal": {r: math.fsum(v) / n for r, v in f["shapley_equal"].items()},
            "aspasia_largest": f["aspasia_largest"], "runs_with_works": f["runs_with_works"]}
     return out

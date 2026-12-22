@@ -158,4 +158,10 @@ representative runs, and `check_z1.py`, an offline check without ZTES or third-p
 
 ## Amendments
 
-None.
+1. **22 December 2026, after the first run: exact arithmetic in the oracle.** The offline check
+   failed on Python 3.10 and passed on 3.13, because `sum()` over floating-point numbers adds with
+   compensation from Python 3.12 on, so the last digits of the oracle's means differed between
+   versions. The oracle now adds weights as exact fractions (twelfths) and averages with
+   `math.fsum`, which rounds correctly in every version. The rules, the seeds and the ZTES runs are
+   unchanged; the largest change in `results/summary.json` is 1.6 × 10⁻¹⁴, below the precision
+   reported anywhere. The check passes on Python 3.10 and 3.13.
