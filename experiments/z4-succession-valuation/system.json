@@ -1,0 +1,180 @@
+{
+  "system": "seobe-z4-succession-valuation",
+  "title": "Seobe VI, Z4 | Succession through the community's teaching, and the content of the chapter",
+  "abstractions": [
+    "tick",
+    "presence",
+    "term",
+    "quadrangle",
+    "synergy"
+  ],
+  "types": {
+    "Presence": {
+      "record": {
+        "role": "text",
+        "holder": "integer",
+        "present": "boolean",
+        "competent": "boolean",
+        "tick": "integer"
+      }
+    },
+    "Act": {
+      "record": {
+        "op": "text",
+        "work": "integer",
+        "kind": "text",
+        "members": {
+          "list": "text"
+        },
+        "step": "integer",
+        "tick": "integer",
+        "anticipation": "boolean",
+        "basis": "integer",
+        "length": "integer",
+        "preparation": "integer"
+      }
+    },
+    "Dividend": {
+      "record": {
+        "work": "integer",
+        "kind": "text",
+        "members": {
+          "list": "text"
+        },
+        "equal": "integer",
+        "control": "integer",
+        "super": "integer",
+        "enabled": "boolean"
+      }
+    },
+    "Term": {
+      "record": {
+        "role": "text",
+        "holder": "integer",
+        "start": "integer",
+        "length": "integer",
+        "competent": "boolean",
+        "tick": "integer",
+        "after": "integer",
+        "predecessor": "integer",
+        "lucky": "boolean",
+        "via_pool": "boolean"
+      }
+    }
+  },
+  "constants": {
+    "ROLES": [
+      "T",
+      "P",
+      "F",
+      "I"
+    ],
+    "WORKS": [
+      [
+        "transformation",
+        [
+          "T",
+          "P",
+          "F",
+          "I"
+        ],
+        7
+      ],
+      [
+        "logos",
+        [
+          "T",
+          "F"
+        ],
+        5
+      ],
+      [
+        "legitimacy",
+        [
+          "T",
+          "P"
+        ],
+        3
+      ],
+      [
+        "transfer",
+        [
+          "T",
+          "I"
+        ],
+        4
+      ],
+      [
+        "teaching",
+        [
+          "T",
+          "P"
+        ],
+        3
+      ]
+    ],
+    "WEIGHTS12": {
+      "equal": {
+        "transformation": 3,
+        "logos": 3,
+        "legitimacy": 3,
+        "transfer": 3,
+        "teaching": 0
+      },
+      "control": {
+        "transformation": 6,
+        "logos": 2,
+        "legitimacy": 2,
+        "transfer": 2,
+        "teaching": 0
+      },
+      "super": {
+        "transformation": 8,
+        "logos": 2,
+        "legitimacy": 2,
+        "transfer": 2,
+        "teaching": 0
+      }
+    },
+    "ANTICIPATION": false,
+    "T": 100,
+    "FORESIGHT": 0,
+    "PREPARATION": false,
+    "MODE": "work",
+    "TEACH": "none",
+    "NEED_H": 10,
+    "RESERVE": 2
+  },
+  "bindings": {
+    "now": {
+      "note": "logical time: the last admitted tick (a year)",
+      "from": "tick",
+      "select": "last",
+      "default": -1
+    },
+    "presence": {
+      "from": "presence",
+      "select": "all"
+    },
+    "terms": {
+      "from": "term",
+      "select": "all"
+    },
+    "acts": {
+      "from": "quadrangle",
+      "select": "all"
+    },
+    "dividends": {
+      "from": "synergy",
+      "select": "all"
+    }
+  },
+  "plan": [
+    {
+      "phase": 1
+    },
+    {
+      "phase": 2
+    }
+  ]
+}

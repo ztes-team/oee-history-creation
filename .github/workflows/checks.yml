@@ -24,6 +24,8 @@ jobs:
         run: python -I experiments/z2-concentration/check_z2.py
       - name: Z3, offline
         run: python -I experiments/z3-validation/check_z3.py
+      - name: Z4, offline
+        run: python -I experiments/z4-succession-valuation/check_z4.py
   re-execution:
     runs-on: ubuntu-latest
     steps:
@@ -81,3 +83,13 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Z3, every part and every ZTES run again, compared with the stored results
         run: python -B -X utf8 experiments/z3-validation/run.py
+  z4-re-execution:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Z4, every condition and every ZTES run again, compared with the stored results
+        run: python -B -X utf8 experiments/z4-succession-valuation/run.py

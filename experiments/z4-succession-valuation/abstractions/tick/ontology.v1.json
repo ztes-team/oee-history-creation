@@ -1,0 +1,8 @@
+{
+  "note": "A tick of logical time: a year of the process.",
+  "inputs": {
+    "context": []
+  },
+  "returns": "integer",
+  "boundary": true
+}

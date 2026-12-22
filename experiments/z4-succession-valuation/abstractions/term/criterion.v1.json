@@ -1,0 +1,17 @@
+{
+  "note": "A holder's term, announced once in the tick its rule fixes. A successor from the exogenous stream follows Z3's rule. A successor from the community's pool is announced at his predecessor's departure and requires a candidate in the pool, read from the record as completed teachings minus terms already filled from the pool. A successor's competence is recomputed from the record: the predecessor's competence and his part in a completed work with Aspasia.",
+  "inputs": {
+    "context": [
+      "now",
+      "terms",
+      "acts"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Term"
+    }
+  },
+  "body": {
+    "result": "term_ok(w, terms, acts, now, ROLES, FORESIGHT, MODE)"
+  }
+}
