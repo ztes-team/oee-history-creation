@@ -68,8 +68,10 @@ The pool starts empty and is shared by all roles.
 competent and took part in a completed work with Aspasia during his term (κ₀ = 0). A lineage that has
 lost competence does not regain it.
 
-**Announcement.** A pool successor is known at the departure. His term is announced at
-max(start − h, departure tick).
+**Announcement.** A pool successor is known at the departure, and his term is announced then. Since
+Aspasia's foresight reaches only h ticks ahead, this is equivalent to announcing it at
+max(start − h, departure tick). The order of departures within a tick is the order of the roles
+T, P, F, I.
 
 ## Teaching policies (rule 2 of Aspasia's policy)
 
