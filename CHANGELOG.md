@@ -8,6 +8,10 @@
 - Z2, concentration of synergy and Aspasia's capacity (`experiments/z2-concentration/`): registered
   design, the ZTES system with announced terms, the oracle (10,000 seeds for each of 72 conditions),
   1,440 runs, an offline check and two figures. Z2-H0 to Z2-H4 hold; Z2-H5 deviates.
+- Z3, validation of the pattern (`experiments/z3-validation/`): registered design; process synergy
+  over coalitions with enablement, transmission of competence through work recomputed by a criterion,
+  redundancy, the best policy after the fact and sensitivity at 33 points; 960 ZTES runs, an offline
+  check and two figures. Z3-H0 to Z3-H4 and Z3-H6 to Z3-H9 hold; Z3-H5 deviates.
 - E1, simultaneity against capability (`experiments/e1-simultaneity/`): registered design, the
   ZTES system, the oracle, 3,600 runs with 360 reversed-agenda repetitions, exact probabilities for
   180 conditions, an offline check and two figures. All registered predictions hold.
