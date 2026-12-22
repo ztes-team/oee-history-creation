@@ -20,6 +20,10 @@
 - Z5, a community that renews itself (`experiments/z5-community/`): registered design; the community
   as an abstraction whose criterion reads its counter and the pool from the record; 500 ZTES runs, an
   offline check and a figure. Z5-H0 to Z5-H4 hold; Z5-H5 deviates.
+- The pattern of Aspasia's quadrangle collected in `theory/pattern.md` (proposed for Section 6.5 of
+  version 7.5): definitions, mechanisms of continuity, properties with their status and the findings
+  of Z1–Z5; an index of the studies in `experiments/README.md`; `theory/` updated (status S, the
+  pattern's concepts, open questions, regimes).
 - E1, simultaneity against capability (`experiments/e1-simultaneity/`): registered design, the
   ZTES system, the oracle, 3,600 runs with 360 reversed-agenda repetitions, exact probabilities for
   180 conditions, an offline check and two figures. All registered predictions hold.

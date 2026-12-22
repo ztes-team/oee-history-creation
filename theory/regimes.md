@@ -17,3 +17,7 @@ consent; Pericles, political authority; Socrates, philosophical and scientific a
 Alcibiades, the instrument. The governing event is admitted only with the consent of the three
 authorities and with all four present on one prefix; the value of the goal lies wholly in the
 dividend of the full configuration (Table 5 of the paper).
+
+The pattern behind this mechanism, independent of the scenario, is defined and checked in
+[`pattern.md`](pattern.md). Seobe V is its boundary case: every action belongs to the chapter that the
+transformation opens, so η = 1.

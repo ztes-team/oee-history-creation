@@ -51,7 +51,8 @@ together they take about two minutes.
 | Folder | What it holds |
 |---|---|
 | [`online-resource-1/`](online-resource-1/README.md) | Online Resource 1 of the paper, byte for byte: Seobe I–IV (`examples/migrations/`), Seobe V (`examples/criterion/`), the checkers, the digest list and ZTES Minimal 0.1.4 (`vendor/`) |
-| [`theory/`](theory/README.md) | The concepts of the paper as one system: statements, dependencies, status (adopted, introduced, reading, executed), regimes and open questions |
+| [`theory/`](theory/README.md) | The concepts of the paper as one system: statements, dependencies, status (adopted, introduced, reading, executed, checked in the studies), regimes, open questions, and the pattern of Aspasia's quadrangle ([`pattern.md`](theory/pattern.md)) |
+| [`experiments/`](experiments/README.md) | Index of the studies beyond the paper, their common method and what each adds to the pattern |
 | [`experiments/e1-simultaneity/`](experiments/e1-simultaneity/README.md) | E1, simultaneity against capability: the quadrangle in ticks with random presence and capability as speed of work; exact probabilities for 180 conditions and 3,600 recorded runs |
 | [`experiments/z1-golden-age/`](experiments/z1-golden-age/README.md) | Z1, the golden age as a process of Aspasia's quadrangle: founding, works, succession, window and halt; 12 conditions, 1,200 recorded runs (preliminary) |
 | [`experiments/z2-concentration/`](experiments/z2-concentration/README.md) | Z2, concentration of synergy and Aspasia's capacity: foresight and preparation, with a superadditive control; 72 conditions, 1,440 recorded runs (preliminary) |
@@ -77,24 +78,19 @@ and less so the more common time there is. All registered predictions hold.
 python experiments/e1-simultaneity/check_e1.py     # offline, about 5 s, no packages
 ```
 
-**Z1 and Z2: the golden age as a process (preliminary).** Aspasia's quadrangle is one abstraction; the
-process it generates, the golden age, has a founding, works, holders who come and go, and a halt. Z1
-produces a finite window, a rare second window and the class of the halt, but most of the synergy
-comes from pair works. In Z2 Aspasia's foresight and preparation raise the share of the quadrangle to
-just under one half under equal weights, and only when the four roles have full succession and an
-anticipation is recorded. Z3 validates the pattern: when works outside a chapter have no value, all
-synergy belongs to the full quadrangle (a theorem that holds in every run), and its level depends on
-continuity; transmission of competence through work sustains the chain; no policy buys concentration
-under equal weights without giving up value; the orderings hold at all 33 sensitivity points. Z4
-shows that Aspasia's teaching alone cannot sustain a golden age without an outside supply of
-successors, though with partial succession it turns a short one into one of decades, and locates the
-threshold ε* below which her capacity serves the quadrangle for three contents of a chapter. Z5 shows
-that a community renewing itself makes the golden age self-sustaining, nearly as long and as
-valuable as with assured outside succession, so that every continuity condition of the pattern is
-now a mechanism of the pattern itself.
-[Z1](experiments/z1-golden-age/README.md) · [Z2](experiments/z2-concentration/README.md) ·
-[Z3](experiments/z3-validation/README.md) · [Z4](experiments/z4-succession-valuation/README.md) ·
-[Z5](experiments/z5-community/README.md)
+**Z1–Z5: the pattern of Aspasia's quadrangle (preliminary).** The quadrangle is defined as a formal
+pattern of the architecture of creation, and the process it generates, the golden age, as a chain of
+windows linked by recorded anticipations and competent successors
+([`theory/pattern.md`](theory/pattern.md)). The studies check the pattern, not Athens or Pirot:
+
+- **Z1, Z2:** the window, the halt, rarity, and the creator's capacity.
+- **Z3:** the proposition of the boundary case (all synergy belongs to the full quadrangle when no
+  work carries value outside a chapter), transmission of competence through work, the best policy,
+  and robustness at 33 points.
+- **Z4, Z5:** succession through teaching and through a community that renews itself. Every
+  continuity condition becomes a mechanism of the pattern.
+
+[Index of the studies](experiments/README.md)
 
 ```
 python experiments/z1-golden-age/check_z1.py       # offline, about 20 s, no packages

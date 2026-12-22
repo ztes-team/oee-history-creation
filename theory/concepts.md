@@ -57,7 +57,18 @@ Section numbers refer to the paper; *calculus*, *ZTES* and *OEE* to the sources 
 | Circle dance | 7.4, 8.5 | correct infinite execution 𝔒 and fair halt (calculus Thm. 4, Cor. 8) | R; illustrated in ZTES Minimal 0.1.4 |
 | The whole scenario, figure by figure | Table 2 | Defs. 3, 9; outcome classes | R |
 
-## 4. Where the executed concepts are checked
+## 4. The pattern of Aspasia's quadrangle (proposed for version 7.5, Section 6.5)
+
+| Concept | Statement in brief | Rests on | Status |
+|---|---|---|---|
+| **P1** The pattern 𝒜 = (Σ_𝒜, ρ_𝒜) | Four roles carried by lineages of holders; a transformation of the shared criterion is admitted only on a prefix on which the four streams of presence coincide and each has evaluated it | Defs. 6, 7; C3; Prop. 2 | I (proposed); S (E1, Z1–Z5) |
+| **P2** Window | The longest segment on which the four coincide and at least one transformation is admitted | P1 | I (proposed); S (Z1) |
+| **P3** Golden age 𝒵 | The recurrence of ρ_𝒜: a chain of windows linked by recorded anticipations and competent successors; internal migrations; the final halt by Prop. 1 | Def. 8; Prop. 1; C3 | I (proposed); S (Z2–Z5) |
+| **P4** Chapter, enablement, synergy of the process | A transformation opens a chapter that enables pair works by a content rule; v(S) from runs of coalitions; m(M) and η = m(M)/v(M) | Synergy of a configuration; Section 9.11 | I (proposed); S (Z3–Z5) |
+| **Proposition (boundary case)** | If no work carries value outside an open chapter, v(S) = 0 for S ≠ M and η = 1 in every run | P1, P4; S1 | I (proposed); proved; S (Z3–Z5) |
+| Transmission through work; succession from a pool; a community that renews itself | Mechanisms that make competence and succession products of the pattern | P1; reading of Section 7.2 (teaching by the community) | I (proposed); S (Z3–Z5) |
+
+## 5. Where the executed concepts are checked
 
 | Subsection | Evidence | Check |
 |---|---|---|

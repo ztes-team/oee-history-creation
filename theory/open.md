@@ -22,6 +22,25 @@ this repository as separate studies, each with a design committed before its fir
   [E1](../experiments/e1-simultaneity/README.md) studies how much capability can make up for a lack
   of simultaneity, in the model.
 
+## From the studies Z1–Z5 (the pattern, [`pattern.md`](pattern.md))
+
+Addressed in the model:
+- the golden age as a process, its halt and its rarity (Z1, Z2);
+- synergy concentrated on the full configuration, which follows only under enablement, as a
+  proposition (Z3);
+- competence and succession as mechanisms of the pattern (Z3–Z5).
+
+Still open:
+- foresight of departures, since abandoned transformations are the largest remaining loss (Z2, Z3);
+- competence created by teaching itself, and candidates who leave the pool unused (Z4, Z5);
+- the levels, which depend on the fixed numbers of the model; only the robust orderings are claimed
+  in general (Z3, Part D);
+- for the application:
+  - the community's rate of renewal;
+  - what belongs to a chapter, and ε against ε\*;
+  - the role of AI;
+  - the scale of time.
+
 ## From Section 12
 
 - A more exact formalization of the boundary regimes.

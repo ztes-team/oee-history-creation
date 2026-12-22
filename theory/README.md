@@ -10,6 +10,7 @@ the paper uses it, and whether Section 9 executes it. They follow the paper and 
 | [dependencies.md](dependencies.md) | The layers of dependence, as a diagram |
 | [regimes.md](regimes.md) | The regimes and mechanisms of Section 8 against their formal anchors |
 | [open.md](open.md) | The questions the paper leaves open |
+| [pattern.md](pattern.md) | The pattern of Aspasia's quadrangle and the golden age, proposed for version 7.5 (Section 6.5): definitions, mechanisms of continuity, properties with their status, findings of the studies Z1–Z5 |
 
 **Status**, as in Table 1 of the paper:
 
@@ -18,6 +19,8 @@ the paper uses it, and whether Section 9 executes it. They follow the paper and 
 - **R**: a reading of the scenario in the formal vocabulary;
 - **E**: executed in Section 9, with the subsection given; the evidence is in
   [`online-resource-1/`](../online-resource-1/README.md).
+- **S**: checked in the studies of this repository ([`experiments/`](../experiments/README.md)), outside the
+  paper's version 7.4.
 
 **Sources**, cited as in the paper:
 
