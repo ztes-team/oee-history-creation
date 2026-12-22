@@ -1,0 +1,17 @@
+{
+  "note": "A holder's term, announced once in the tick its rule fixes: FORESIGHT ticks before its start, and under transmission through work not before the predecessor's term ends. A successor's competence is recomputed from the record: the predecessor's competence and either the recorded draw or, under transmission through work, the predecessor's part in a completed work with Aspasia.",
+  "inputs": {
+    "context": [
+      "now",
+      "terms",
+      "acts"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Term"
+    }
+  },
+  "body": {
+    "result": "term_ok(w, terms, acts, now, ROLES, FORESIGHT, MODE)"
+  }
+}

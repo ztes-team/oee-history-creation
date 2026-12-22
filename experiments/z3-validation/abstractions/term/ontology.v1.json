@@ -1,0 +1,8 @@
+{
+  "note": "Announcement of a holder's term (start, length, competence, predecessor, the outcome of the recorded draw).",
+  "inputs": {
+    "context": []
+  },
+  "returns": "Term",
+  "boundary": true
+}
