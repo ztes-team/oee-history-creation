@@ -1,0 +1,8 @@
+{
+  "note": "Arrival or departure of a holder of a role, with the holder's competence.",
+  "inputs": {
+    "context": []
+  },
+  "returns": "Presence",
+  "boundary": true
+}

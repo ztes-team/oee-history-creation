@@ -1,0 +1,19 @@
+{
+  "note": "tau of the quadrangle: one step per tick, resting on earlier ticks; every member of the configuration present and competent (evolutive consensus over the same prefix); the work derived from the record; Aspasia's policy with foresight over the announced terms; the founding rule; the length fixed at the start by the preparation in the record.",
+  "inputs": {
+    "context": [
+      "presence",
+      "terms",
+      "candidates",
+      "acts",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Act"
+    }
+  },
+  "body": {
+    "result": "quad_ok(w, presence, terms, candidates, acts, now, ROLES, WORKS, ANTICIPATION, FORESIGHT, PREPARATION, T, TEACH, NEED_H, RESERVE)"
+  }
+}

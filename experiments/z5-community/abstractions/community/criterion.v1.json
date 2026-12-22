@@ -1,0 +1,19 @@
+{
+  "note": "A candidate is admitted in the current tick only when the community's counter, read from the record of presence since its last candidate, has reached CYCLE and the pool, read from the record, holds fewer than CAP.",
+  "inputs": {
+    "context": [
+      "presence",
+      "candidates",
+      "acts",
+      "terms",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Candidate"
+    }
+  },
+  "body": {
+    "result": "community_ok(w, presence, candidates, acts, terms, now, ROLES, CYCLE, CAP)"
+  }
+}

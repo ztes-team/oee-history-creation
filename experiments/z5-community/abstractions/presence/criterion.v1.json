@@ -1,0 +1,16 @@
+{
+  "note": "An arrival or departure in the current tick, for a role of the quadrangle, agreeing with the holder's announced term and its competence.",
+  "inputs": {
+    "context": [
+      "now",
+      "terms"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Presence"
+    }
+  },
+  "body": {
+    "result": "presence_ok(w, terms, now, ROLES)"
+  }
+}

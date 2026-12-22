@@ -1,0 +1,16 @@
+{
+  "note": "The community renews itself: one candidate for every CYCLE ticks in which a competent holder of P is present, counted since its last candidate, while the pool holds fewer than CAP. It uses neither Aspasia's time nor a configuration of the quadrangle.",
+  "inputs": {
+    "context": [
+      "presence",
+      "candidates",
+      "acts",
+      "terms",
+      "now"
+    ]
+  },
+  "returns": "Candidate",
+  "body": {
+    "result": "community_next(presence, candidates, acts, terms, now, ROLES, CYCLE, CAP)"
+  }
+}
