@@ -1,0 +1,14 @@
+{
+  "note": "Aspasia's quadrangle as one abstraction: its ontology is Aspasia's policy (start the largest configuration present, transformation first) and the continuation of the open work, one step per tick.",
+  "inputs": {
+    "context": [
+      "presence",
+      "acts",
+      "now"
+    ]
+  },
+  "returns": "Act",
+  "body": {
+    "result": "quad_next(presence, acts, now, ROLES, WORKS, ANTICIPATION)"
+  }
+}

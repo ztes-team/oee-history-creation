@@ -1,0 +1,133 @@
+{
+  "system": "seobe-z1-golden-age",
+  "title": "Seobe VI, Z1 | The golden age as a process of Aspasia's quadrangle",
+  "abstractions": [
+    "tick",
+    "presence",
+    "quadrangle",
+    "synergy"
+  ],
+  "types": {
+    "Presence": {
+      "record": {
+        "role": "text",
+        "holder": "integer",
+        "present": "boolean",
+        "competent": "boolean",
+        "tick": "integer"
+      }
+    },
+    "Act": {
+      "record": {
+        "op": "text",
+        "work": "integer",
+        "kind": "text",
+        "members": {
+          "list": "text"
+        },
+        "step": "integer",
+        "tick": "integer",
+        "anticipation": "boolean",
+        "basis": "integer"
+      }
+    },
+    "Dividend": {
+      "record": {
+        "work": "integer",
+        "kind": "text",
+        "members": {
+          "list": "text"
+        },
+        "equal": "integer",
+        "control": "integer"
+      }
+    }
+  },
+  "constants": {
+    "ROLES": [
+      "T",
+      "P",
+      "F",
+      "I"
+    ],
+    "WORKS": [
+      [
+        "transformation",
+        [
+          "T",
+          "P",
+          "F",
+          "I"
+        ],
+        7
+      ],
+      [
+        "logos",
+        [
+          "T",
+          "F"
+        ],
+        5
+      ],
+      [
+        "legitimacy",
+        [
+          "T",
+          "P"
+        ],
+        3
+      ],
+      [
+        "transfer",
+        [
+          "T",
+          "I"
+        ],
+        4
+      ]
+    ],
+    "WEIGHTS12": {
+      "equal": {
+        "transformation": 3,
+        "logos": 3,
+        "legitimacy": 3,
+        "transfer": 3
+      },
+      "control": {
+        "transformation": 6,
+        "logos": 2,
+        "legitimacy": 2,
+        "transfer": 2
+      }
+    },
+    "ANTICIPATION": false
+  },
+  "bindings": {
+    "now": {
+      "note": "logical time: the last admitted tick (a year)",
+      "from": "tick",
+      "select": "last",
+      "default": -1
+    },
+    "presence": {
+      "from": "presence",
+      "select": "all"
+    },
+    "acts": {
+      "from": "quadrangle",
+      "select": "all"
+    },
+    "dividends": {
+      "from": "synergy",
+      "select": "all"
+    }
+  },
+  "plan": [
+    {
+      "phase": 1
+    },
+    {
+      "phase": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "note": "tau of the quadrangle: one step per tick, resting on earlier ticks; every member of the configuration present and competent (evolutive consensus over the same prefix); the work derived from the record; Aspasia's policy; the founding rule.",
+  "inputs": {
+    "context": [
+      "presence",
+      "acts",
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Act"
+    }
+  },
+  "body": {
+    "result": "quad_ok(w, presence, acts, now, ROLES, WORKS, ANTICIPATION)"
+  }
+}

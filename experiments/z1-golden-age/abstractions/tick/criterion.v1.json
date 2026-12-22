@@ -1,0 +1,15 @@
+{
+  "note": "Ticks follow one another: 0, 1, 2, ...",
+  "inputs": {
+    "context": [
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "integer"
+    }
+  },
+  "body": {
+    "result": "w == now + 1"
+  }
+}
