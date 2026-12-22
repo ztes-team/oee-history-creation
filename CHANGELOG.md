@@ -12,6 +12,11 @@
   over coalitions with enablement, transmission of competence through work recomputed by a criterion,
   redundancy, the best policy after the fact and sensitivity at 33 points; 960 ZTES runs, an offline
   check and two figures. Z3-H0 to Z3-H4 and Z3-H6 to Z3-H9 hold; Z3-H5 deviates.
+- Z4, succession through the community's teaching and the content of the chapter
+  (`experiments/z4-succession-valuation/`): registered design with Amendment 1 (an exploratory
+  need-first policy); a pool of successors filled by teaching and read from the record by the
+  criterion of the term; thresholds ε* for three content rules; 380 ZTES runs, an offline check and a
+  figure. Z4-H0, Z4-H1 and Z4-H3 to Z4-H5 hold; Z4-H2 deviates.
 - E1, simultaneity against capability (`experiments/e1-simultaneity/`): registered design, the
   ZTES system, the oracle, 3,600 runs with 360 reversed-agenda repetitions, exact probabilities for
   180 conditions, an offline check and two figures. All registered predictions hold.
