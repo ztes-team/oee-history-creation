@@ -169,6 +169,16 @@ preparation a transformation takes max(1, L_T − p) ticks.
 8; 2,000 seeds each. Oracle only: only constants change, and the oracle is validated against ZTES
 on Parts A and B.
 
+## Seeds
+
+- Parts A and C, and the exogenous conditions of Part B, use the seeds of Z1 and Z2 for (π, κ, A).
+- The conditions with transmission through work use the seeds of exogenous κ = 1, so the two are
+  compared seed by seed.
+- The second F lineage is drawn from a seed derived from the run's seed.
+- Part D uses at every point the seeds of (π, κ, A) of C2 and C4. The draws change with the ranges.
+
+The person-level game of Z3-H7 values every work at its weight (ε = 1).
+
 ## Instruments
 
 - **Oracle** (`oracle.py`, independent of the ZTES code):
