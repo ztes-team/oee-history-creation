@@ -1,0 +1,8 @@
+{
+  "note": "Announcement of a holder's term (start, length, competence), FORESIGHT ticks before its start or at tick 0.",
+  "inputs": {
+    "context": []
+  },
+  "returns": "Term",
+  "boundary": true
+}

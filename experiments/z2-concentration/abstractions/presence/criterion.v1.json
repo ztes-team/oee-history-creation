@@ -1,0 +1,15 @@
+{
+  "note": "A presence event belongs to the current tick and to a role of the quadrangle.",
+  "inputs": {
+    "context": [
+      "now"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Presence"
+    }
+  },
+  "body": {
+    "result": "now >= 0 and w['tick'] == now and w['role'] in ROLES"
+  }
+}

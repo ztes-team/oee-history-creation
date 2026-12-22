@@ -1,0 +1,13 @@
+{
+  "note": "KPI abstraction: after every completed work, the Harsanyi dividend of its configuration, by Moebius inversion of v over the subsets of the configuration under the three weightings (in twelfths).",
+  "inputs": {
+    "context": [
+      "acts",
+      "dividends"
+    ]
+  },
+  "returns": "Dividend",
+  "body": {
+    "result": "dividend_next(acts, dividends, WORKS, WEIGHTS12)"
+  }
+}

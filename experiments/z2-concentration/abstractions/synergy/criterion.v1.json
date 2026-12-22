@@ -1,0 +1,16 @@
+{
+  "note": "The dividend recomputed from the record.",
+  "inputs": {
+    "context": [
+      "acts",
+      "dividends"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Dividend"
+    }
+  },
+  "body": {
+    "result": "w == dividend_next(acts, dividends, WORKS, WEIGHTS12)"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Aspasia's quadrangle as one abstraction: its ontology is Aspasia's policy (rule 1: the transformation when the four are present and the founding rule allows it; rule 2: a pair work that completes before the next assembly she foresees; rule 3: wait) and the continuation of the open work, one step per tick.",
+  "inputs": {
+    "context": [
+      "presence",
+      "terms",
+      "acts",
+      "now"
+    ]
+  },
+  "returns": "Act",
+  "body": {
+    "result": "quad_next(presence, terms, acts, now, ROLES, WORKS, ANTICIPATION, FORESIGHT, PREPARATION, T)"
+  }
+}

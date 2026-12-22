@@ -1,0 +1,238 @@
+# Z2: Aspasia's quadrangle with foresight over announced terms and preparation by pair works.
+# Functions used by the specifications.
+
+
+def role_state(presence, now, roles):
+    # For every role: is a competent holder present in tick `now`? Each holder's last event counts.
+    last = {}
+    for r in roles:
+        last[r] = {}
+    for p in presence:
+        if p["tick"] <= now:
+            last[p["role"]][p["holder"]] = p
+    state = {}
+    for r in roles:
+        state[r] = False
+        for h in last[r]:
+            p = last[r][h]
+            if p["present"] and p["competent"]:
+                state[r] = True
+    return state
+
+
+def all_present(presence, now, members, roles):
+    state = role_state(presence, now, roles)
+    ok = True
+    for r in members:
+        ok = ok and state[r]
+    return ok
+
+
+def co_present(presence, t, roles):
+    return all_present(presence, t, roles, roles)
+
+
+def foreseen(terms, t, roles):
+    # By the announced terms: is every role held by a competent holder in tick t?
+    ok = True
+    for r in roles:
+        held = False
+        for x in terms:
+            if x["role"] == r and x["competent"] and x["start"] <= t and t < x["start"] + x["length"]:
+                held = True
+        ok = ok and held
+    return ok
+
+
+def co_present_at(presence, terms, now, t, roles):
+    # The record for ticks up to now; the announced terms beyond.
+    if t <= now:
+        return co_present(presence, t, roles)
+    return foreseen(terms, t, roles)
+
+
+def work_spec(kind, works):
+    for w in works:
+        if w[0] == kind:
+            return w
+    return None
+
+
+def open_work(acts):
+    # The work in progress, if any: its last act, or None. Each act carries the work's length.
+    if len(acts) == 0:
+        return None
+    a = acts[-1]
+    if a["op"] == "abandon":
+        return None
+    if a["step"] == a["length"] - 1:
+        return None
+    return a
+
+
+def completed(acts):
+    out = []
+    for a in acts:
+        if a["op"] != "abandon" and a["step"] == a["length"] - 1:
+            out.append(a)
+    return out
+
+
+def preparation(acts):
+    # Distinct kinds of pair work completed since the last completed transformation.
+    kinds = []
+    for a in completed(acts):
+        if a["kind"] == "transformation":
+            kinds = []
+        elif not (a["kind"] in kinds):
+            kinds = kinds + [a["kind"]]
+    return len(kinds)
+
+
+def founding_allowed(presence, terms, acts, now, u, roles):
+    # A transformation may start in tick u outside the co-presence interval of the first window
+    # only if an anticipation is recorded.
+    trans = [a for a in completed(acts) if a["kind"] == "transformation"]
+    if len(trans) == 0:
+        return True
+    for a in trans:
+        if a["anticipation"]:
+            return True
+    ok = True
+    for t in range(trans[0]["tick"], u + 1):
+        ok = ok and co_present_at(presence, terms, now, t, roles)
+    return ok
+
+
+def next_assembly(presence, terms, acts, now, roles, foresight, horizon):
+    # t*: the first tick in (now, now + foresight] in which the four are foreseen and a
+    # transformation would be allowed; None if there is none.
+    for u in range(now + 1, min(now + foresight, horizon - 1) + 1):
+        if foreseen(terms, u, roles) and founding_allowed(presence, terms, acts, now, u, roles):
+            return u
+    return None
+
+
+def act(op, work, kind, members, step, now, anticipation, basis, length, prep):
+    return {"op": op, "work": work, "kind": kind, "members": members, "step": step, "tick": now,
+            "anticipation": anticipation, "basis": basis, "length": length, "preparation": prep}
+
+
+def quad_next(presence, terms, acts, now, roles, works, anticipation, foresight, prepare, horizon):
+    if now < 0:
+        return None
+    for a in acts:
+        if a["tick"] == now:
+            return None
+    cur = open_work(acts)
+    if cur is not None:
+        if not all_present(presence, now, cur["members"], roles):
+            return act("abandon", cur["work"], cur["kind"], cur["members"], cur["step"], now, False,
+                       cur["basis"], cur["length"], cur["preparation"])
+        step = cur["step"] + 1
+        last = step == cur["length"] - 1
+        return act("step", cur["work"], cur["kind"], cur["members"], step, now,
+                   last and cur["kind"] == "transformation" and anticipation,
+                   cur["basis"], cur["length"], cur["preparation"])
+    if not all_present(presence, now, ["T"], roles):
+        return None
+    number = 0
+    if len(acts) > 0:
+        number = acts[-1]["work"] + 1
+    n_done = len(completed(acts))
+    trans = works[0]
+    if all_present(presence, now, trans[1], roles) and founding_allowed(presence, terms, acts, now, now, roles):
+        p = 0
+        if prepare:
+            p = preparation(acts)
+        return act("start", number, trans[0], trans[1], 0, now, False, n_done, trans[2] - p, p)
+    tstar = next_assembly(presence, terms, acts, now, roles, foresight, horizon)
+    for spec in works[1:]:
+        if not all_present(presence, now, spec[1], roles):
+            continue
+        if tstar is None or now + spec[2] - 1 < tstar:
+            return act("start", number, spec[0], spec[1], 0, now, False, n_done, spec[2], 0)
+    return None
+
+
+def quad_ok(w, presence, terms, acts, now, roles, works, anticipation, foresight, prepare, horizon):
+    # The criterion states each condition on its own; it then requires the policy's choice.
+    if now < 0 or w["tick"] != now:
+        return False
+    for a in acts:
+        if a["tick"] == now:
+            return False
+    spec = work_spec(w["kind"], works)
+    if spec is None or w["members"] != spec[1]:
+        return False
+    cur = open_work(acts)
+    if w["op"] == "abandon":
+        return (cur is not None and w["work"] == cur["work"] and w["length"] == cur["length"]
+                and not all_present(presence, now, spec[1], roles))
+    if not all_present(presence, now, spec[1], roles):
+        return False
+    if w["op"] == "step":
+        if cur is None or w["work"] != cur["work"] or w["step"] != cur["step"] + 1 or w["kind"] != cur["kind"]:
+            return False
+        if w["length"] != cur["length"] or w["preparation"] != cur["preparation"] or w["basis"] != cur["basis"]:
+            return False
+        last = w["step"] == w["length"] - 1
+        return w["anticipation"] == (last and w["kind"] == "transformation" and anticipation)
+    if w["op"] == "start":
+        if cur is not None or w["step"] != 0 or w["anticipation"]:
+            return False
+        if w["basis"] != len(completed(acts)):
+            return False
+        if w["kind"] == "transformation":
+            p = 0
+            if prepare:
+                p = preparation(acts)
+            if w["preparation"] != p or w["length"] != spec[2] - p:
+                return False
+            if not founding_allowed(presence, terms, acts, now, now, roles):
+                return False
+        elif w["length"] != spec[2] or w["preparation"] != 0:
+            return False
+        return w == quad_next(presence, terms, acts, now, roles, works, anticipation, foresight, prepare, horizon)
+    return False
+
+
+def value(coalition, works, weights):
+    # v(S): the weights of the goals whose configuration S contains.
+    v = 0
+    for spec in works:
+        inside = True
+        for r in spec[1]:
+            inside = inside and r in coalition
+        if inside:
+            v = v + weights[spec[0]]
+    return v
+
+
+def subsets(members):
+    out = [[]]
+    for r in members:
+        out = out + [s + [r] for s in out]
+    return out
+
+
+def dividend(members, works, weights):
+    # Harsanyi dividend of the configuration: Moebius inversion of v over its subsets.
+    m = 0
+    for s in subsets(members):
+        sign = 1
+        if (len(members) - len(s)) % 2 == 1:
+            sign = -1
+        m = m + sign * value(s, works, weights)
+    return m
+
+
+def dividend_next(acts, dividends, works, weights):
+    done = completed(acts)
+    if len(done) <= len(dividends):
+        return None
+    a = done[len(dividends)]
+    return {"work": a["work"], "kind": a["kind"], "members": a["members"],
+            "equal": dividend(a["members"], works, weights["equal"]),
+            "control": dividend(a["members"], works, weights["control"]),
+            "super": dividend(a["members"], works, weights["super"])}
