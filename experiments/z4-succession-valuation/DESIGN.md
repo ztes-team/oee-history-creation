@@ -186,4 +186,15 @@ Z4-H0 and Z4-H1 follow from the rules. The others are not derived and can fail.
 
 ## Amendments
 
-None.
+1. **22 December 2026, before the full run.** This amendment follows a smoke test of the code on 400
+   seeds per condition at full capacity.
+   - **What the smoke test showed:** with π₀ = 0, neither teaching policy sustained a chain of
+     50 years (0 of 400). Under rule 1 Aspasia always transforms when the four are present, so she
+     never teaches during the windows, which is when the holders' terms run out.
+   - **What is added:** a fourth policy, as exploratory with no prediction. **need-first:** when the
+     pool holds fewer candidates than the need (defined as for "need") and T and P are present,
+     teaching comes before rule 1, even when the four are present; otherwise there is no teaching.
+     Part A then has 24 conditions; the ZTES runs include its conditions (10 seeds each, full
+     coalition).
+   - **What is unchanged:** the registered hypotheses and their tests. They are evaluated on the
+     registered policies only.
