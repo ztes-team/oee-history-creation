@@ -49,8 +49,8 @@ term ends within 10 ticks.
 
   The community counts the teachings Aspasia completed up to the previous tick.
 - **Rates:** c ∈ {none, 10, 5} ticks.
-- **The pool** holds at most 3 candidates in total. Aspasia's teaching adds to it only while it holds
-  fewer than 3.
+- **The limit of 3** binds only the community: it adds a candidate only while the pool holds fewer
+  than 3. Aspasia's teaching adds to the pool as in Z4, so that without the community Z5 is Z4.
 
 ## Conditions
 
