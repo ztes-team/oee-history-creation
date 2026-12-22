@@ -61,32 +61,46 @@ work derives its proposal from the record (G_history) and none makes the higher 
 | legitimacy | the political authority accepts the rule | {T, P} | 3: proposal, consent, consensus |
 | transfer | the instrument's criterion is turned (Aspasia takes Alcibiades) | {T, I} | 4: proposal, consent, governing event, execution |
 
-All members of M_j must be present and competent at every tick of the work; a work whose
-configuration breaks before its last tick is recorded as abandoned and has no value. The creator
-performs one work at a time. **Aspasia's policy** (the ontology of T): when idle, she starts the
-work with the largest configuration that is present and competent, the transformation first, then
-logos, legitimacy and transfer.
+Every tick of a work is one recorded step of the quadrangle, admitted only if all members of
+M_j are present and competent in that tick (evolutive consensus over the same prefix, Proposition 2).
+If they are not, the work is recorded as abandoned in that tick and has no value; a work still open
+at the end of the horizon is cut and has no value. The creator performs one work at a time and one
+step per tick: a new work can start in the tick after the previous work completed or was abandoned.
+**Aspasia's policy** (the ontology of 𝒜): when idle and present, she starts the first work, in the
+order transformation, logos, legitimacy, transfer, whose configuration is present and competent in
+that tick and whose start the founding rule below allows.
 
 **Value and synergy.** The value of a work for a coalition S is v(S) = Σ_j w_j · [S ⊇ M_j] over the
 goals; with exclusive competences this is a sum of unanimity games, so the dividend of a work's
 configuration equals its goal's weight. Two weightings: equal (1/4 each), and a control in which the
 transformation weighs 1/2 and each other work 1/6. The weights do not change the dynamics; both are
-computed from the same records.
+computed from the same records. A KPI abstraction `synergy` records, after every completed
+work, the dividend of its configuration, computed from v by Möbius inversion over the subsets of M_j.
 
 **Founding, window and halt.**
 
-- *Founding*: the first completed transformation (Definition 7 under evolutive consensus).
-- *Window*: from the founding to the end of the last transformation before the four competences are
-  no longer co-present again; a *second window* begins with a later founding.
-- *Halt*: the first tick after which no work of any kind is admitted again within the horizon.
-- *Anticipation*: with A = yes, a holder of T who leaves after at least one transformation records an
-  anticipation, a criterion in K that is not in force (Definition 8). A transformation after a
-  window has closed (a second founding) requires a recorded anticipation; with A = no it cannot
-  occur.
+- *Co-presence*: a tick in which every role has a competent holder present; a *co-presence
+  interval* is a maximal run of such ticks.
+- *Window*: the span, within one co-presence interval, from the start of its first completed
+  transformation to the end of its last. The *founding* of a window is its first completed
+  transformation (Definition 7 under evolutive consensus). The first window is the earliest; any
+  later window is a *second window*.
+- *Founding rule*: a transformation may start in a co-presence interval later than the one that holds
+  the first window only if an anticipation is recorded.
+- *Anticipation*: with A = yes, every completed transformation records in its last step an
+  anticipation, a criterion in K that is not in force (Definition 8); with A = no it records none.
+- *Halt*: the tick of the last step of the last work in the horizon; relative to G\*_r the process
+  terminates there.
+- *Cause of the end of the first window*: the roles without a competent holder present in the tick
+  after the co-presence interval of the first window ends, or `horizon` if it ends at T.
 - *Class of the halt at the end of the first window*:
   - `end`: no anticipation recorded;
-  - `migration`: an anticipation recorded and a second founding realized within the horizon;
-  - `open`: an anticipation recorded and no second founding within the horizon — Not Yet at T.
+  - `migration`: an anticipation recorded and a second window realized within the horizon;
+  - `open`: an anticipation recorded and no second window within the horizon — Not Yet at T.
+
+**Random draws**, in this order for each role T, P, F, I: the first start and length; then, for each
+succession, one draw against π and, if it succeeds, the gap, the length and one draw against κ. The
+seed of run i in a condition is derived from the condition and i.
 
 ## Conditions
 
@@ -116,7 +130,7 @@ record must equal those of the oracle; any disagreement is an error, not a resul
 |---|---|---|
 | **Z1-H1** (simultaneity, S1) | No transformation is completed without all four competent holders present at each of its ticks. | every run |
 | **Z1-H2** (synergy, S2) | With exclusive competences, the dividend of every completed work equals the weight of its goal, and Aspasia's Shapley share of Σ is the largest of the four. | every run |
-| **Z1-H3** (window, S3) | Every window lies within the intersection of the presence intervals of competent holders of the four roles, and ends with the departure or loss of competence of one of them. | every run |
+| **Z1-H3** (window, S3) | Every window lies within one co-presence interval of competent holders of the four roles, and that interval ends, or the horizon is reached, less than 7 ticks after the window ends. | every run |
 | **Z1-H4** (class of the halt, S4) | With A = no, no halt is a migration and no second window occurs. | every run with A = no |
 | **Z1-H5** (rarity, S5) | With A = yes, the probability of a second window given a first is below 0.10 for π ≤ 0.5, and does not decrease with π or with κ. | oracle frequencies |
 
