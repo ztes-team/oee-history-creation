@@ -17,6 +17,9 @@
   need-first policy); a pool of successors filled by teaching and read from the record by the
   criterion of the term; thresholds ε* for three content rules; 380 ZTES runs, an offline check and a
   figure. Z4-H0, Z4-H1 and Z4-H3 to Z4-H5 hold; Z4-H2 deviates.
+- Z5, a community that renews itself (`experiments/z5-community/`): registered design; the community
+  as an abstraction whose criterion reads its counter and the pool from the record; 500 ZTES runs, an
+  offline check and a figure. Z5-H0 to Z5-H4 hold; Z5-H5 deviates.
 - E1, simultaneity against capability (`experiments/e1-simultaneity/`): registered design, the
   ZTES system, the oracle, 3,600 runs with 360 reversed-agenda repetitions, exact probabilities for
   180 conditions, an offline check and two figures. All registered predictions hold.

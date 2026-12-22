@@ -57,6 +57,7 @@ together they take about two minutes.
 | [`experiments/z2-concentration/`](experiments/z2-concentration/README.md) | Z2, concentration of synergy and Aspasia's capacity: foresight and preparation, with a superadditive control; 72 conditions, 1,440 recorded runs (preliminary) |
 | [`experiments/z3-validation/`](experiments/z3-validation/README.md) | Z3, validation of the pattern: process synergy with enablement, transmission of competence through work, redundancy, the best policy after the fact, sensitivity at 33 points; 960 recorded runs (preliminary) |
 | [`experiments/z4-succession-valuation/`](experiments/z4-succession-valuation/README.md) | Z4, succession through the community's teaching and the content of the chapter: a pool of successors filled by teaching, and the threshold ε* for three content rules; 380 recorded runs (preliminary) |
+| [`experiments/z5-community/`](experiments/z5-community/README.md) | Z5, a community that renews itself: candidates trained by the community without Aspasia, combined with her teaching and with exogenous succession; 500 recorded runs (preliminary) |
 
 `online-resource-1/` is never edited in place: a new version of the supplement replaces it whole,
 with its own digest list. Further studies enter as new folders, each with a design committed before
@@ -87,15 +88,20 @@ continuity; transmission of competence through work sustains the chain; no polic
 under equal weights without giving up value; the orderings hold at all 33 sensitivity points. Z4
 shows that Aspasia's teaching alone cannot sustain a golden age without an outside supply of
 successors, though with partial succession it turns a short one into one of decades, and locates the
-threshold ε* below which her capacity serves the quadrangle for three contents of a chapter.
+threshold ε* below which her capacity serves the quadrangle for three contents of a chapter. Z5 shows
+that a community renewing itself makes the golden age self-sustaining, nearly as long and as
+valuable as with assured outside succession, so that every continuity condition of the pattern is
+now a mechanism of the pattern itself.
 [Z1](experiments/z1-golden-age/README.md) · [Z2](experiments/z2-concentration/README.md) ·
-[Z3](experiments/z3-validation/README.md) · [Z4](experiments/z4-succession-valuation/README.md)
+[Z3](experiments/z3-validation/README.md) · [Z4](experiments/z4-succession-valuation/README.md) ·
+[Z5](experiments/z5-community/README.md)
 
 ```
 python experiments/z1-golden-age/check_z1.py       # offline, about 20 s, no packages
 python experiments/z2-concentration/check_z2.py    # offline, about 1.5 min, no packages
 python experiments/z3-validation/check_z3.py       # offline, about 5 min, no packages
 python experiments/z4-succession-valuation/check_z4.py   # offline, about 8 min, no packages
+python experiments/z5-community/check_z5.py              # offline, about 11 min, no packages
 ```
 
 ## Related repositories
