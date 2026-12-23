@@ -129,7 +129,11 @@ directly or by recomputation.
   - 0, 0 and 8 differences of 24 against the supplied route.
 
 **H1, outputs without grounds.**
-- The outcome inheritance gives the 24 outputs of the rule in every trace.
+- In every trace with a revised rule, the outcome inheritance gives the 24 outputs of the rule. The
+  revised rules read only the priority and the actions already played.
+- In the traces with the initial rule it does not. The initial rule repeats the last score, so it
+  reads the epilogue: a rule that reads history cannot even be executed without part of its
+  grounds.
 - It verifies neither target in any trace.
 
 **H2, the anticipation alone.**
