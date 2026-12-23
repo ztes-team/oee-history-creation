@@ -10,6 +10,7 @@ the paper uses it, and whether Section 9 executes it. They follow the paper and 
 | [dependencies.md](dependencies.md) | The layers of dependence, as a diagram |
 | [regimes.md](regimes.md) | The regimes and mechanisms of Section 8 against their formal anchors |
 | [open.md](open.md) | The questions the paper leaves open |
+| [migrations.md](migrations.md) | The pattern of migrations, the basic one of the three boundary-case patterns, proposed for version 7.5 (Section 6.5.1): admission as a migration into history, the hierarchy of migrations, witness sets and the skeleton, Proposition M1 and Corollary M2 with proofs; checked in S-A |
 | [pattern.md](pattern.md) | The pattern of Aspasia's quadrangle and the golden age, proposed for version 7.5 (Section 6.5): definitions, mechanisms of continuity, properties with their status, findings of the studies Z1–Z5 |
 
 **Status**, as in Table 1 of the paper:

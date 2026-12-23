@@ -1,8 +1,10 @@
 # Studies beyond the paper
 
 E1 studies one condition of Seobe V. Z1–Z5 check the pattern of Aspasia's quadrangle, which is
-collected in [`theory/pattern.md`](../theory/pattern.md). They are checks of the pattern, not
-simulations of Athens or Pirot, and their outcomes follow from its rules.
+collected in [`theory/pattern.md`](../theory/pattern.md). S-A checks the pattern of migrations
+([`theory/migrations.md`](../theory/migrations.md)) on the stored traces of Seobe I–IV. They are
+checks of the patterns, not simulations of Athens or Pirot, and their outcomes follow from their
+rules.
 
 ## Common method
 
@@ -30,6 +32,7 @@ simulations of Athens or Pirot, and their outcomes follow from its rules.
 | [Z3](z3-validation/README.md) | Validation: process synergy with enablement, transmission through work, redundancy, the best policy, sensitivity | 4 parts; 960 | Z3-H0–H4, H6–H9 | Z3-H5 (no tension between foresight and transmission) |
 | [Z4](z4-succession-valuation/README.md) | Succession through the creator's teaching; the content of the chapter and ε\* | 32 × 10,000 × 8 coalitions; 380 | Z4-H0, H1, H3–H5 | Z4-H2 (teaching alone does not sustain) |
 | [Z5](z5-community/README.md) | A community that renews itself | 36 × 10,000 × 8 coalitions; 500 | Z5-H0–H4 | Z5-H5 (teaching becomes redundant, not a cost) |
+| [S-A](sa-inheritance/README.md) | What a successor must inherit to verify the grounds of a rule | 39 traces × 2 targets; 10,000 random inheritances per trace and q; 140,400 ZTES verdicts | S-A-H0–H7 | — |
 
 ## What each study adds to the pattern
 
@@ -41,6 +44,7 @@ simulations of Athens or Pirot, and their outcomes follow from its rules.
 | Z3 | The proposition of the boundary case (S2b); S2a by roles; transmission through work; the policy bound; robust orderings |
 | Z4 | Succession as a mechanism: the creator's teaching is not enough; the threshold ε\* for three content rules |
 | Z5 | A community that renews itself closes the last exogenous condition of continuity |
+| S-A | Pattern of migrations ([`theory/migrations.md`](../theory/migrations.md)): Proposition M1 and Corollary M2 on the executable instance; what a successor must inherit (the answer to Section 9.10) |
 
 ## Checks
 
@@ -51,7 +55,9 @@ python experiments/z2-concentration/check_z2.py            # about 1.5 min
 python experiments/z3-validation/check_z3.py               # about 5 min
 python experiments/z4-succession-valuation/check_z4.py     # about 8 min
 python experiments/z5-community/check_z5.py                # about 11 min
+python experiments/sa-inheritance/check_sa.py              # about 1 min
 ```
 
 Each `run.py` executes its study again on ZTES and compares the outcomes with the stored results; it
-needs the packages in `requirements.txt`.
+needs the packages in `requirements.txt`, except S-A's, which uses the copy of ZTES Minimal 0.1.4 in
+`online-resource-1/vendor`.

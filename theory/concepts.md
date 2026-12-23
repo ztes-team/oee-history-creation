@@ -68,7 +68,18 @@ Section numbers refer to the paper; *calculus*, *ZTES* and *OEE* to the sources 
 | **Proposition (boundary case)** | If no work carries value outside an open chapter, v(S) = 0 for S ≠ M and η = 1 in every run | P1, P4; S1 | I (proposed); proved; S (Z3–Z5) |
 | Transmission through work; succession from a pool; a community that renews itself | Mechanisms that make competence and succession products of the pattern | P1; reading of Section 7.2 (teaching by the community) | I (proposed); S (Z3–Z5) |
 
-## 5. Where the executed concepts are checked
+## 5. The pattern of migrations (proposed for version 7.5, Section 6.5.1)
+
+| Concept | Statement in brief | Rests on | Status |
+|---|---|---|---|
+| **M1** Admission as a migration into history | A candidate passes from proposal into the record, is never withdrawn and can be derived again; refusal is its end | Axioms 0 and 1; R2; Def. 8 | I (proposed) |
+| **M2** The hierarchy of migrations | Event, regime, process, lineage; a higher level is composed of lower ones; the anticipated criterion migrates twice | Defs. 7, 8, 9; Prop. 1 | I (proposed) |
+| **M3–M5** Read set, witness set, inherited record, skeleton | What the checks of R2 read; a set closed under it; gapped replay; the coordinates of all events and the hash of the last | R2; ZTES Minimal `replay.py` | I (proposed); S (S-A) |
+| **M6** Identity through migration | A successor preserves its predecessor's identity with respect to a target if it can verify the target's grounds | M3–M5 | I (proposed); S (S-A) |
+| **Proposition M1, Corollary M2** | A witness set suffices; with the skeleton, the payloads of its specifications and observations suffice, the rest is recomputed | M3–M5; D1; R2 | I (proposed); proved; S (S-A) |
+| **M7** Migration as an evolutionary pattern | The policy of migration is recorded and inherited; an end cuts the lineage | M2; Prop. 1; Def. 7 | I (proposed); S-B planned |
+
+## 6. Where the executed concepts are checked
 
 | Subsection | Evidence | Check |
 |---|---|---|

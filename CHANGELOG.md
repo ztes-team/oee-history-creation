@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- The pattern of migrations in `theory/migrations.md` (proposed for Section 6.5.1 of version 7.5):
+  admission as a migration into history, the hierarchy of migrations, witness sets, the inherited
+  record and the skeleton, identity through migration, Proposition M1 and Corollary M2 with proofs;
+  `theory/` updated (concepts, open questions).
+- S-A, what a successor must inherit (`experiments/sa-inheritance/`): registered design with one
+  detail before the first run; the oracle and gapped replay on ZTES over the 39 stored traces of
+  Seobe I–IV, read only; witness sets, recency, the outcome, the anticipation, the evidence with
+  recomputation, single deletions and random loss (140,400 shared verdicts); an offline check.
+  S-A-H0 to S-A-H7 hold.
 - Z1, the golden age as a process of Aspasia's quadrangle (`experiments/z1-golden-age/`): registered
   design, the ZTES system, the oracle (20,000 seeds for each of 12 conditions), 1,200 runs, an offline
   check and a figure. Z1-H1 to Z1-H4 hold; Z1-H5 deviates. Amendment 1: exact arithmetic in the oracle.

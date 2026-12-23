@@ -51,7 +51,7 @@ together they take about two minutes.
 | Folder | What it holds |
 |---|---|
 | [`online-resource-1/`](online-resource-1/README.md) | Online Resource 1 of the paper, byte for byte: Seobe I–IV (`examples/migrations/`), Seobe V (`examples/criterion/`), the checkers, the digest list and ZTES Minimal 0.1.4 (`vendor/`) |
-| [`theory/`](theory/README.md) | The concepts of the paper as one system: statements, dependencies, status (adopted, introduced, reading, executed, checked in the studies), regimes, open questions, and the pattern of Aspasia's quadrangle ([`pattern.md`](theory/pattern.md)) |
+| [`theory/`](theory/README.md) | The concepts of the paper as one system: statements, dependencies, status (adopted, introduced, reading, executed, checked in the studies), regimes, open questions, the pattern of migrations ([`migrations.md`](theory/migrations.md)) and the pattern of Aspasia's quadrangle ([`pattern.md`](theory/pattern.md)) |
 | [`experiments/`](experiments/README.md) | Index of the studies beyond the paper, their common method and what each adds to the pattern |
 | [`experiments/e1-simultaneity/`](experiments/e1-simultaneity/README.md) | E1, simultaneity against capability: the quadrangle in ticks with random presence and capability as speed of work; exact probabilities for 180 conditions and 3,600 recorded runs |
 | [`experiments/z1-golden-age/`](experiments/z1-golden-age/README.md) | Z1, the golden age as a process of Aspasia's quadrangle: founding, works, succession, window and halt; 12 conditions, 1,200 recorded runs (preliminary) |
@@ -59,6 +59,7 @@ together they take about two minutes.
 | [`experiments/z3-validation/`](experiments/z3-validation/README.md) | Z3, validation of the pattern: process synergy with enablement, transmission of competence through work, redundancy, the best policy after the fact, sensitivity at 33 points; 960 recorded runs (preliminary) |
 | [`experiments/z4-succession-valuation/`](experiments/z4-succession-valuation/README.md) | Z4, succession through the community's teaching and the content of the chapter: a pool of successors filled by teaching, and the threshold ε* for three content rules; 380 recorded runs (preliminary) |
 | [`experiments/z5-community/`](experiments/z5-community/README.md) | Z5, a community that renews itself: candidates trained by the community without Aspasia, combined with her teaching and with exogenous succession; 500 recorded runs (preliminary) |
+| [`experiments/sa-inheritance/`](experiments/sa-inheritance/README.md) | S-A, what a successor must inherit: witness sets, the skeleton and recomputation on the 39 stored traces of Seobe I–IV; 140,400 ZTES verdicts (preliminary) |
 
 `online-resource-1/` is never edited in place: a new version of the supplement replaces it whole,
 with its own digest list. Further studies enter as new folders, each with a design committed before
@@ -98,6 +99,29 @@ python experiments/z2-concentration/check_z2.py    # offline, about 1.5 min, no 
 python experiments/z3-validation/check_z3.py       # offline, about 5 min, no packages
 python experiments/z4-succession-valuation/check_z4.py   # offline, about 8 min, no packages
 python experiments/z5-community/check_z5.py              # offline, about 11 min, no packages
+```
+
+**S-A: what a successor must inherit (preliminary).** Migrations are the basic boundary-case pattern:
+every admission is a migration into history ([`theory/migrations.md`](theory/migrations.md)).
+Section 9.10 asks how much of the record a successor must inherit to verify the grounds for a rule.
+The pattern answers it with a proof:
+- the specifications and observations that the derivation read, transitively;
+- the skeleton of the record;
+- everything derived can be recomputed.
+
+S-A checks this on the 39 stored traces of Seobe I–IV, with an oracle and with gapped replay on
+ZTES:
+- the witness set of a rule is 16 to 28 events and is unique;
+- no truncation to the most recent events verifies a rule unless it drops nothing but the genesis;
+- the outcome and John's entry alone verify nothing;
+- under random loss of 10 % of the record, fewer than one successor in five can verify a revised
+  rule.
+
+All registered predictions hold.
+[Results](experiments/sa-inheritance/README.md) · [registered design](experiments/sa-inheritance/DESIGN.md)
+
+```
+python experiments/sa-inheritance/check_sa.py      # offline, about 1 min, no packages
 ```
 
 ## Related repositories

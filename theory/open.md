@@ -7,7 +7,14 @@ this repository as separate studies, each with a design committed before its fir
 
 - Whether a different substrate could provide the same evidence.
 - How much of the record a successor must inherit to verify the grounds for a rule after the
-  original observations are gone.
+  original observations are gone. Answered for Seobe I–IV by Proposition M1 and Corollary M2
+  ([`migrations.md`](migrations.md)) and checked in [S-A](../experiments/sa-inheritance/README.md):
+  - a successor must inherit the skeleton of the record and the specifications and observations
+    that the derivation read;
+  - the derived events can be recomputed;
+  - recency truncation does not suffice.
+
+  Open: inheritance over many generations (S-B).
 - How a system could extend the language of operations, which the authors supply, with each new
   operation checked under an existing authority.
 - Eschatology and the circle dance as fairness are not tested by Seobe; the circle dance is only
