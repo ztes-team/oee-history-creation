@@ -1,4 +1,8 @@
-# Seobe: an executable study of history and creation in evolutionary AI systems
+# oee-history-creation: Seobe, an executable study of history and creation in evolutionary AI systems
+
+*This repository was called `seobe` until December 2026; links to the old name lead here. Its name
+follows the naming of the OEE repositories: `ztes-minimal` is the substrate, and every application
+of the calculus is named `oee-<domain>`.*
 
 **Seobe (Migrations) is the executable instance of the paper “An Ontology of History and Creation
 for Evolutionary AI Systems”. It runs on ZTES Minimal, the zero-tier execution substrate of the OEE

@@ -6,7 +6,7 @@ version: 1.0.0
 license:
   - MIT
   - CC-BY-4.0
-repository-code: "https://github.com/ztes-team/seobe"
+repository-code: "https://github.com/ztes-team/oee-history-creation"
 authors:
   - name: "ZTES team"
     website: "https://github.com/ztes-team"
