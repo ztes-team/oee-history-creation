@@ -30,5 +30,5 @@ the paper uses it, and whether Section 9 executes it. They follow the paper and 
 - *OEE*: Radenković et al. (2026b), Evolutive consensus for agentic AI, Facta Universitatis, Series:
   Electronics and Energetics 39(4):723–765, DOI 10.2298/FUEE2604723R;
 - *calculus*: Škarić et al. (2026a), A Calculus of Execution for Interacting Binary Relations,
-  version 6, https://doi.org/10.5281/zenodo.24665076;
+  version 8, all versions: https://doi.org/10.5281/zenodo.20474341;
 - *ZTES Minimal*: Škarić et al. (2026b), version 0.1.4, https://doi.org/10.5281/zenodo.25256193.

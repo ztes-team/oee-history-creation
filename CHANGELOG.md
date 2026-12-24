@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The base paper is cited by version 8 (all versions: https://doi.org/10.5281/zenodo.20474341) in place of version 6; the
+  labels of version 6 are unchanged in it. `LICENSE` names the ZTES team, the author of the software.
 - The pattern of migrations in `theory/migrations.md` (proposed for Section 6.5.1 of version 7.5):
   admission as a migration into history, the hierarchy of migrations, witness sets, the inherited
   record and the skeleton, identity through migration, Proposition M1 and Corollary M2 with proofs;

@@ -132,7 +132,7 @@ python experiments/sa-inheritance/check_sa.py      # offline, about 1 min, no pa
 
 - [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): the substrate, with Axiom 0, the record,
   R1 and R2, and the examples of the calculus (https://doi.org/10.5281/zenodo.24416119; version 0.1.4,
-  https://doi.org/10.5281/zenodo.25256193). Its [registered studies X1–X3](https://github.com/ztes-team/ztes-minimal/blob/main/experiments/README.md#registered-studies-x1x4)
+  https://doi.org/10.5281/zenodo.25256193). Its [registered studies X1–X3](https://github.com/ztes-team/ztes-minimal/blob/main/experiments/README.md#registered-studies)
   are those on which Table 2 of the paper draws for migration and the circle dance.
 - [OEE Blockchain](https://github.com/ztes-team/oee-blockchain): its order-evidence study, on which
   Table 2 draws for the history that a passage of the circle dance rests on.
@@ -150,7 +150,7 @@ python experiments/sa-inheritance/check_sa.py      # offline, about 1 min, no pa
   evolutive agents. Facta Universitatis, Series: Electronics and Energetics 39(4):723–765.
   DOI 10.2298/FUEE2604723R
 - Škarić M, Ivanović A, Radenković M, Prokhorov S, Labus A, Radenković B (2026). A Calculus of
-  Execution for Interacting Binary Relations. Version 6. https://doi.org/10.5281/zenodo.24665076
+  Execution for Interacting Binary Relations. Version 8. All versions: https://doi.org/10.5281/zenodo.20474341
 
 ## Authorship
 

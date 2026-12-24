@@ -87,5 +87,5 @@ references:
       - {family-names: "Radenković", given-names: "Božidar"}
     publisher: {name: "Zenodo"}
     year: 2026
-    version: "6"
-    doi: "10.5281/zenodo.24665076"
+    version: "8"
+    doi: "10.5281/zenodo.20474341"
