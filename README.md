@@ -132,7 +132,8 @@ python experiments/sa-inheritance/check_sa.py      # offline, about 1 min, no pa
 
 - [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): the substrate, with Axiom 0, the record,
   R1 and R2, and the examples of the calculus (https://doi.org/10.5281/zenodo.24416119; version 0.1.4,
-  https://doi.org/10.5281/zenodo.25256193).
+  https://doi.org/10.5281/zenodo.25256193). Its [registered studies X1–X4](https://github.com/ztes-team/ztes-minimal/blob/main/experiments/README.md#registered-studies-x1x4)
+  are those on which Table 2 of the paper draws for migration and the circle dance.
 - [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents): heuristic agents and
   their experiments on the same substrate.
 
@@ -149,19 +150,23 @@ python experiments/sa-inheritance/check_sa.py      # offline, about 1 min, no pa
 - Škarić M, Ivanović A, Radenković M, Prokhorov S, Labus A, Radenković B (2026). A Calculus of
   Execution for Interacting Binary Relations. Version 6. https://doi.org/10.5281/zenodo.24665076
 
-## Authors
+## Authorship
 
-ZTES team, the authors of [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): Milan Škarić and
-Aleksandar Ivanović (Enon Solutions, Belgrade), Miloš Radenković (School of Computing, Union
-University, Belgrade), Sergei Prokhorov (S.I. Vavilov Institute for the History of Science and
-Technology, Russian Academy of Sciences, Moscow), Aleksandra Labus and Božidar Radenković
-(University of Belgrade, FON).
-
-Parts of the code and documentation were prepared with the help of AI assistants (Claude,
-ChatGPT); the authors reviewed all changes and are responsible for them.
+The ZTES team: Milan Škarić and Aleksandar Ivanović (Enon Solutions, Belgrade), Miloš Radenković
+(School of Computing, Union University, Belgrade), Sergei Prokhorov (S.I. Vavilov Institute for the
+History of Science and Technology, Russian Academy of Sciences, Moscow), Aleksandra Labus and Božidar
+Radenković (University of Belgrade, FON). Parts of the code and documentation were prepared with the
+help of AI assistants (Claude, ChatGPT); the authors reviewed every proposal before accepting it.
 
 ## License and citation
 
 Code is under the [MIT License](LICENSE); records, results and documentation are under CC BY 4.0
 ([LICENSE-DATA.md](LICENSE-DATA.md)). The included copy of ZTES Minimal keeps its own license and
 citation metadata. To cite this repository, use [CITATION.cff](CITATION.cff).
+
+## Notice
+
+This repository is research software, a supplement to scientific papers. It is provided as is, for
+research and teaching, with no warranty that it is correct or fit for any purpose. It is not designed
+for use where an error could cause harm; whoever uses it does so at their own risk, and the authors
+accept no liability for any use of it.
